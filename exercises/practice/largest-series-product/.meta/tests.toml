@@ -39,6 +39,7 @@ description = "reports zero if all spans include zero"
 [5d81aaf7-4f67-4125-bf33-11493cc7eab7]
 description = "rejects span longer than string length"
 include = false
+comment = "Superseded, not unsupported: replaced by 0ae1ce53 (test rejects_span_longer_than_string_length), which calls largest_product(\"123\", 4) and expects std::domain_error from the digits.size() < span check. REQUIRE_THROWS_AS checks only the exception type, so the upstream error-message change between the two cases has no C++ equivalent."
 
 [0ae1ce53-d9ba-41bb-827f-2fceb64f058b]
 description = "rejects span longer than string length"
@@ -47,10 +48,12 @@ reimplements = "5d81aaf7-4f67-4125-bf33-11493cc7eab7"
 [06bc8b90-0c51-4c54-ac22-3ec3893a079e]
 description = "reports 1 for empty string and empty product (0 span)"
 include = false
+comment = "Track choice, not a language limitation: largest_product(\"\", 0) can be expressed in C++ and the reference returns 1 via its early if (span == 0) return 1. Excluded since the exercise was added (#515) and no generated test exists; the learner contract (instructions.md) only describes spans of 1 or more, so the exclusion is kept."
 
 [3ec0d92e-f2e2-4090-a380-70afee02f4c0]
 description = "reports 1 for nonempty string and empty product (0 span)"
 include = false
+comment = "Track choice, not a language limitation: largest_product(\"123\", 0) can be expressed in C++ and the reference returns 1 via its early if (span == 0) return 1, before any length or digit validation. Excluded since the exercise was added (#515) and no generated test exists; same 0-span contract decision as 06bc8b90, so the exclusion is kept."
 
 [6d96c691-4374-4404-80ee-2ea8f3613dd4]
 description = "rejects empty string and nonzero span"

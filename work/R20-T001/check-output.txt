@@ -1,0 +1,36 @@
+[PASS] git show base tests.toml exit code: expected=0 actual=0
+counts: {"before": {"total": 18, "included": 13, "excluded": 5}, "after": {"total": 18, "included": 13, "excluded": 5}}
+[PASS] canonical entries: expected=18 actual=18
+[PASS] excluded entries: expected=5 actual=5
+[PASS] include values unchanged vs base: expected=(['02acd5a6-3bbf-46df-8282-8b313a80a7c9', '0ae1ce53-d9ba-41bb-827f-2fceb64f058b', '46356a67-7e02-489e-8fea-321c2fa7b4a4', '673210a3-33cd-4708-940b-c482d7a88f9d', '6cf66098-a6af-4223-aab1-26aeeefc7402', '6ef0df9f-52d4-4a5d-b210-f6fae5f20e19', '76dcc407-21e9-424c-a98e-609f269622b5', '7a38f2d6-3c35-45f6-8d6f-12e6e32d4d74', '7c82f8b7-e347-48ee-8a22-f672323324d4', '88523f65-21ba-4458-a76a-b4aaf6e4cb5e', 'a2dcb54b-2b8f-4993-92dd-5ce56dece64a', 'c859f34a-9bfe-4897-9c2f-6d7f8598e7f0', 'f1376b48-1157-419d-92c2-1d7e36a70b8a'], ['06bc8b90-0c51-4c54-ac22-3ec3893a079e', '3ec0d92e-f2e2-4090-a380-70afee02f4c0', '5d81aaf7-4f67-4125-bf33-11493cc7eab7', '5fe3c0e5-a945-49f2-b584-f0814b4dd1ef', '6d96c691-4374-4404-80ee-2ea8f3613dd4']) actual=(['02acd5a6-3bbf-46df-8282-8b313a80a7c9', '0ae1ce53-d9ba-41bb-827f-2fceb64f058b', '46356a67-7e02-489e-8fea-321c2fa7b4a4', '673210a3-33cd-4708-940b-c482d7a88f9d', '6cf66098-a6af-4223-aab1-26aeeefc7402', '6ef0df9f-52d4-4a5d-b210-f6fae5f20e19', '76dcc407-21e9-424c-a98e-609f269622b5', '7a38f2d6-3c35-45f6-8d6f-12e6e32d4d74', '7c82f8b7-e347-48ee-8a22-f672323324d4', '88523f65-21ba-4458-a76a-b4aaf6e4cb5e', 'a2dcb54b-2b8f-4993-92dd-5ce56dece64a', 'c859f34a-9bfe-4897-9c2f-6d7f8598e7f0', 'f1376b48-1157-419d-92c2-1d7e36a70b8a'], ['06bc8b90-0c51-4c54-ac22-3ec3893a079e', '3ec0d92e-f2e2-4090-a380-70afee02f4c0', '5d81aaf7-4f67-4125-bf33-11493cc7eab7', '5fe3c0e5-a945-49f2-b584-f0814b4dd1ef', '6d96c691-4374-4404-80ee-2ea8f3613dd4'])
+[PASS] 5d81aaf7-4f67-4125-bf33-11493cc7eab7 still excluded: expected=False actual=False
+[PASS] 5d81aaf7-4f67-4125-bf33-11493cc7eab7 rationale present: expected=True actual=True
+[PASS] 5d81aaf7-4f67-4125-bf33-11493cc7eab7 rationale names test or limitation: expected=True actual=True
+[PASS] 5d81aaf7-4f67-4125-bf33-11493cc7eab7 has no generated test: expected=False actual=False
+[PASS] 5d81aaf7-4f67-4125-bf33-11493cc7eab7 replacement case exists: expected=1 actual=1
+[PASS] 5d81aaf7-4f67-4125-bf33-11493cc7eab7 replacement test name: expected='rejects_span_longer_than_string_length' actual='rejects_span_longer_than_string_length'
+[PASS] 5d81aaf7-4f67-4125-bf33-11493cc7eab7 rationale cites replacement: expected=True actual=True
+[PASS] 06bc8b90-0c51-4c54-ac22-3ec3893a079e still excluded: expected=False actual=False
+[PASS] 06bc8b90-0c51-4c54-ac22-3ec3893a079e rationale present: expected=True actual=True
+[PASS] 06bc8b90-0c51-4c54-ac22-3ec3893a079e rationale names test or limitation: expected=True actual=True
+[PASS] 06bc8b90-0c51-4c54-ac22-3ec3893a079e has no generated test: expected=False actual=False
+[PASS] 3ec0d92e-f2e2-4090-a380-70afee02f4c0 still excluded: expected=False actual=False
+[PASS] 3ec0d92e-f2e2-4090-a380-70afee02f4c0 rationale present: expected=True actual=True
+[PASS] 3ec0d92e-f2e2-4090-a380-70afee02f4c0 rationale names test or limitation: expected=True actual=True
+[PASS] 3ec0d92e-f2e2-4090-a380-70afee02f4c0 has no generated test: expected=False actual=False
+[PASS] included UUIDs == tagged test UUIDs: expected=['02acd5a6-3bbf-46df-8282-8b313a80a7c9', '0ae1ce53-d9ba-41bb-827f-2fceb64f058b', '46356a67-7e02-489e-8fea-321c2fa7b4a4', '673210a3-33cd-4708-940b-c482d7a88f9d', '6cf66098-a6af-4223-aab1-26aeeefc7402', '6ef0df9f-52d4-4a5d-b210-f6fae5f20e19', '76dcc407-21e9-424c-a98e-609f269622b5', '7a38f2d6-3c35-45f6-8d6f-12e6e32d4d74', '7c82f8b7-e347-48ee-8a22-f672323324d4', '88523f65-21ba-4458-a76a-b4aaf6e4cb5e', 'a2dcb54b-2b8f-4993-92dd-5ce56dece64a', 'c859f34a-9bfe-4897-9c2f-6d7f8598e7f0', 'f1376b48-1157-419d-92c2-1d7e36a70b8a'] actual=['02acd5a6-3bbf-46df-8282-8b313a80a7c9', '0ae1ce53-d9ba-41bb-827f-2fceb64f058b', '46356a67-7e02-489e-8fea-321c2fa7b4a4', '673210a3-33cd-4708-940b-c482d7a88f9d', '6cf66098-a6af-4223-aab1-26aeeefc7402', '6ef0df9f-52d4-4a5d-b210-f6fae5f20e19', '76dcc407-21e9-424c-a98e-609f269622b5', '7a38f2d6-3c35-45f6-8d6f-12e6e32d4d74', '7c82f8b7-e347-48ee-8a22-f672323324d4', '88523f65-21ba-4458-a76a-b4aaf6e4cb5e', 'a2dcb54b-2b8f-4993-92dd-5ce56dece64a', 'c859f34a-9bfe-4897-9c2f-6d7f8598e7f0', 'f1376b48-1157-419d-92c2-1d7e36a70b8a']
+[PASS] learner stub unchanged vs base: expected=0 actual=0
+[PASS] learner stub still unsolved: expected=False actual=False
+[PASS] dotfiles copied: expected=True actual=True
+[PASS] cmake configure exit code: expected=0 actual=0
+[PASS] cmake build exit code: expected=0 actual=0
+[PASS] test executable exit code: expected=0 actual=0
+executed cases: 13
+[PASS] non-zero test run: expected=True actual=True
+[PASS] executed count == included count: expected=13 actual=13
+[PASS] all executed cases pass: expected=[] actual=[]
+[PASS] named case passes: finds_the_largest_product_if_span_equals_length: expected=True actual=True
+[PASS] named case passes: can_find_the_largest_product_of_2_with_numbers_in_order: expected=True actual=True
+[PASS] named case passes: can_find_the_largest_product_of_2: expected=True actual=True
+
+32 assertions, 0 failed
