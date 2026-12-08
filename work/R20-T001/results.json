@@ -161,6 +161,30 @@
       "pass": true
     },
     {
+      "name": "maintenance doc exists",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "maintenance doc row for 5d81aaf7",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "maintenance doc row for 06bc8b90",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "maintenance doc row for 3ec0d92e",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
       "name": "included UUIDs == tagged test UUIDs",
       "expected": [
         "02acd5a6-3bbf-46df-8282-8b313a80a7c9",
@@ -280,7 +304,8 @@
       ".meta/example.cpp",
       ".meta/example.h"
     ],
-    "base_ref": "main"
+    "base_ref": "git merge-base HEAD origin/main",
+    "base_commit": "3ad5d0e99c0972b7e429d30c9539954207238b37"
   },
   "tools": {
     "python": "3.15.2",

@@ -6,10 +6,15 @@ substituted for the learner stub, runs every enabled test, and checks the
 tests.toml rationales. The working tree is never modified; only evidence
 files in work/R20-T001/ are written.
 
+The "before" counts and the stub comparison use a base ref: $R20_BASE_REF
+if set, else `git merge-base HEAD origin/main`, then origin/main, then main.
+If none resolves the check fails with a message saying how to fix it.
+
 Exit status is non-zero if any assertion fails.
 """
 
 import json
+import os
 import platform
 import re
 import shutil
@@ -24,7 +29,10 @@ ROOT = Path(__file__).resolve().parents[2]
 EXERCISE = ROOT / "exercises" / "practice" / "largest-series-product"
 META = EXERCISE / ".meta"
 OUT = Path(__file__).resolve().parent
-BASE_REF = "main"
+# Base to compare against. Override with R20_BASE_REF=<ref>; otherwise the
+# first candidate that resolves in this checkout is used.
+BASE_ENV = "R20_BASE_REF"
+BASE_CANDIDATES = ["merge-base:origin/main", "origin/main", "main"]
 
 SELECTED = {
     "5d81aaf7-4f67-4125-bf33-11493cc7eab7": "rejects_span_longer_than_string_length",
@@ -65,6 +73,28 @@ def first_line(cmd):
         return "unavailable"
 
 
+def resolve_base():
+    """Return (commit, description) for the base ref, or (None, reason)."""
+    tried = []
+    env = os.environ.get(BASE_ENV, "").strip()
+    candidates = [env] if env else BASE_CANDIDATES
+    for cand in candidates:
+        if cand.startswith("merge-base:"):
+            ref = cand.split(":", 1)[1]
+            rc, out, _ = run(["git", "merge-base", "HEAD", ref], cwd=ROOT)
+            label = f"git merge-base HEAD {ref}"
+        else:
+            rc, out, _ = run(["git", "rev-parse", "--verify", "--quiet",
+                              f"{cand}^{{commit}}"], cwd=ROOT)
+            label = cand
+        tried.append(label)
+        if rc == 0 and out.strip():
+            return out.strip(), label
+    source = f"${BASE_ENV}" if env else "defaults"
+    return None, (f"no base ref found (tried {', '.join(tried)} from {source}); "
+                  f"fetch origin/main or set {BASE_ENV}=<ref>")
+
+
 def toml_counts(text):
     data = tomllib.loads(text)
     included = sorted(k for k, v in data.items() if v.get("include", True))
@@ -83,7 +113,6 @@ def main():
         "solution": files["solution"],
         "test": files["test"],
         "example": files["example"],
-        "base_ref": BASE_REF,
     }
     results["tools"] = {
         "python": sys.version.split()[0],
@@ -93,10 +122,21 @@ def main():
         "git": first_line(["git", "--version"]),
     }
 
+    # --- resolve the base ref; without one the comparison is meaningless ---
+    base, base_label = resolve_base()
+    results["inputs"]["base_ref"] = base_label
+    results["inputs"]["base_commit"] = base
+    print(f"base: {base_label} -> {base}")
+    if base is None:
+        check("base ref resolved", True, base_label)
+        return finish()
+
     # --- tests.toml: parse before (base ref) and after (working tree) ---
     toml_rel = (META / "tests.toml").relative_to(ROOT).as_posix()
-    rc, before_text, _ = run(["git", "show", f"{BASE_REF}:{toml_rel}"], cwd=ROOT)
-    check("git show base tests.toml exit code", 0, rc)
+    rc, before_text, err = run(["git", "show", f"{base}:{toml_rel}"], cwd=ROOT)
+    if not check("git show base tests.toml exit code", 0, rc):
+        print(err.strip())
+        return finish()
     _, inc_before, exc_before = toml_counts(before_text)
     after, inc_after, exc_after = toml_counts((META / "tests.toml").read_text())
     results["counts"] = {
@@ -132,12 +172,20 @@ def main():
                 check(f"{uuid} rationale cites replacement", True,
                       repl[0][:8] in comment and replacement_test in comment)
 
+    # maintenance doc maps each selected UUID to its test and decision
+    doc = ROOT / "docs" / "maintenance" / "largest-series-product.md"
+    doc_text = doc.read_text() if doc.exists() else ""
+    check("maintenance doc exists", True, doc.exists())
+    for uuid in SELECTED:
+        check(f"maintenance doc row for {uuid[:8]}", True,
+              any(uuid in line and "Exclude" in line for line in doc_text.splitlines()))
+
     # every included UUID has exactly one generated test and vice versa
     check("included UUIDs == tagged test UUIDs", inc_after, sorted(tagged))
 
     # --- learner stub still unsolved and unchanged ---
     rels = [p.relative_to(ROOT).as_posix() for p in solution]
-    rc, _, _ = run(["git", "diff", "--quiet", BASE_REF, "--", *rels], cwd=ROOT)
+    rc, _, _ = run(["git", "diff", "--quiet", base, "--", *rels], cwd=ROOT)
     check("learner stub unchanged vs base", 0, rc)
     stub = "\n".join(p.read_text() for p in solution)
     check("learner stub still unsolved", False, "largest_product" in stub)
@@ -184,6 +232,10 @@ def main():
         for name in NAMED_CASES:
             check(f"named case passes: {name}", True, executed.get(name))
 
+    return finish()
+
+
+def finish():
     results["status"] = "fail" if failures else "pass"
     results["failures"] = failures
     (OUT / "results.json").write_text(json.dumps(results, indent=2) + "\n")
