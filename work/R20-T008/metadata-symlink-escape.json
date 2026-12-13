@@ -1,0 +1,23 @@
+{
+  "exercise": "symlink-escape",
+  "errors": [
+    {
+      "code": "PATH_OUTSIDE_EXERCISE",
+      "role": "example",
+      "path": ".meta/example.h",
+      "detail": "resolves to /private<fixture>/exercises/practice/leap/.meta/example.h, outside /private<fixture>/exercises/practice/protein-translation"
+    }
+  ],
+  "files": {
+    "solution": [
+      "protein_translation.cpp",
+      "protein_translation.h"
+    ],
+    "test": [
+      "protein_translation_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp"
+    ]
+  }
+}
