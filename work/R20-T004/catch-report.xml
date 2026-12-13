@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Catch name="rail-fence-cipher">
+  <Group name="rail-fence-cipher">
+    <TestCase name="encode with two rails" tags="[46dc5c50-5538-401d-93a5-41102680d068]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t004-muhisxp9/rail-fence-cipher/rail_fence_cipher_test.cpp" line="8">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="encode with three rails" tags="[25691697-fbd8-4278-8c38-b84068b7bc29]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t004-muhisxp9/rail-fence-cipher/rail_fence_cipher_test.cpp" line="15">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="encode with ending in the middle" tags="[384f0fea-1442-4f1a-a7c4-5cbc2044002c]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t004-muhisxp9/rail-fence-cipher/rail_fence_cipher_test.cpp" line="21">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="decode_with_three_rails" tags="[cd525b17-ec34-45ef-8f0e-4f27c24a7127]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t004-muhisxp9/rail-fence-cipher/rail_fence_cipher_test.cpp" line="25">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="decode_with_five_rails" tags="[dd7b4a98-1a52-4e5c-9499-cbb117833507]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t004-muhisxp9/rail-fence-cipher/rail_fence_cipher_test.cpp" line="30">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="decode_with_six_rails" tags="[93e1ecf4-fac9-45d9-9cd2-591f47d3b8d3]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t004-muhisxp9/rail-fence-cipher/rail_fence_cipher_test.cpp" line="35">
+      <OverallResult success="true"/>
+    </TestCase>
+    <OverallResults successes="6" failures="0" expectedFailures="0"/>
+    <OverallResultsCases successes="6" failures="0" expectedFailures="0"/>
+  </Group>
+  <OverallResults successes="6" failures="0" expectedFailures="0"/>
+  <OverallResultsCases successes="6" failures="0" expectedFailures="0"/>
+</Catch>
