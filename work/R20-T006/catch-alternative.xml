@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Catch name="resistor-color-duo">
+  <Group name="resistor-color-duo">
+    <TestCase name="Brown and black" tags="[ce11995a-5b93-4950-a5e9-93423693b2fc]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t006-sj_5_q7l/alternative/resistor-color-duo/resistor_color_duo_test.cpp" line="8">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Blue and grey" tags="[7bf82f7a-af23-48ba-a97d-38d59406a920]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t006-sj_5_q7l/alternative/resistor-color-duo/resistor_color_duo_test.cpp" line="14">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Yellow and violet" tags="[f1886361-fdfd-4693-acf8-46726fe24e0c]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t006-sj_5_q7l/alternative/resistor-color-duo/resistor_color_duo_test.cpp" line="18">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="White and red" tags="[b7a6cbd2-ae3c-470a-93eb-56670b305640]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t006-sj_5_q7l/alternative/resistor-color-duo/resistor_color_duo_test.cpp" line="22">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Orange and orange" tags="[77a8293d-2a83-4016-b1af-991acc12b9fe]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t006-sj_5_q7l/alternative/resistor-color-duo/resistor_color_duo_test.cpp" line="26">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Ignore additional colors" tags="[0c4fb44f-db7c-4d03-afa8-054350f156a8]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t006-sj_5_q7l/alternative/resistor-color-duo/resistor_color_duo_test.cpp" line="31">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Black and brown, one-digit" tags="[4a8ceec5-0ab4-4904-88a4-daf953a5e818]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t006-sj_5_q7l/alternative/resistor-color-duo/resistor_color_duo_test.cpp" line="36">
+      <OverallResult success="true"/>
+    </TestCase>
+    <OverallResults successes="7" failures="0" expectedFailures="0"/>
+    <OverallResultsCases successes="7" failures="0" expectedFailures="0"/>
+  </Group>
+  <OverallResults successes="7" failures="0" expectedFailures="0"/>
+  <OverallResultsCases successes="7" failures="0" expectedFailures="0"/>
+</Catch>

@@ -1,0 +1,59 @@
+base: git merge-base HEAD origin/main -> 6f428ebef6746c3e9c6dabc8166da8174c475279
+[PASS] base ref resolved: expected=True actual=True
+[PASS] learner stub unchanged vs base: expected=0 actual=0
+[PASS] learner stub still unsolved: expected=False actual=False
+[PASS] reference (.meta) unchanged: expected=0 actual=0
+[PASS] token similarity (identifiers anonymised) < 0.8: expected=True actual=True
+[PASS] reference searches with a loop: expected=True actual=True
+[PASS] alternative has no loop: expected=False actual=False
+[PASS] different container (vector vs unordered_map): expected=(True, True) actual=(True, True)
+[PASS] reference: dotfiles copied: expected=True actual=True
+[PASS] reference: cmake configure exit code: expected=0 actual=0
+[PASS] reference: cmake build exit code (also runs tests): expected=0 actual=0
+[PASS] reference: test executable exists: expected=True actual=True
+[PASS] reference: test executable exit code: expected=0 actual=0
+reference: executed cases: 7
+[PASS] reference: non-zero test run: expected=True actual=True
+[PASS] reference: executed count == expected: expected=7 actual=7
+[PASS] reference: all executed cases pass: expected=[] actual=[]
+[PASS] reference: named case passes: Brown and black: expected=True actual=True
+[PASS] reference: named case passes: Blue and grey: expected=True actual=True
+[PASS] reference: named case passes: Yellow and violet: expected=True actual=True
+[PASS] alternative: dotfiles copied: expected=True actual=True
+[PASS] alternative: cmake configure exit code: expected=0 actual=0
+[PASS] alternative: cmake build exit code (also runs tests): expected=0 actual=0
+[PASS] alternative: test executable exists: expected=True actual=True
+[PASS] alternative: test executable exit code: expected=0 actual=0
+alternative: executed cases: 7
+[PASS] alternative: non-zero test run: expected=True actual=True
+[PASS] alternative: executed count == expected: expected=7 actual=7
+[PASS] alternative: all executed cases pass: expected=[] actual=[]
+[PASS] alternative: named case passes: Brown and black: expected=True actual=True
+[PASS] alternative: named case passes: Blue and grey: expected=True actual=True
+[PASS] alternative: named case passes: Yellow and violet: expected=True actual=True
+[PASS] same enabled cases executed by both: expected=['Black and brown, one-digit', 'Blue and grey', 'Brown and black', 'Ignore additional colors', 'Orange and orange', 'White and red', 'Yellow and violet'] actual=['Black and brown, one-digit', 'Blue and grey', 'Brown and black', 'Ignore additional colors', 'Orange and orange', 'White and red', 'Yellow and violet']
+[PASS] same per-case outcome: expected={'Brown and black': True, 'Blue and grey': True, 'Yellow and violet': True, 'White and red': True, 'Orange and orange': True, 'Ignore additional colors': True, 'Black and brown, one-digit': True} actual={'Brown and black': True, 'Blue and grey': True, 'Yellow and violet': True, 'White and red': True, 'Orange and orange': True, 'Ignore additional colors': True, 'Black and brown, one-digit': True}
+[PASS] reference: diff driver compiles: expected=0 actual=0
+[PASS] alternative: diff driver compiles: expected=0 actual=0
+[PASS] reference: diff driver exit code: expected=0 actual=0
+[PASS] alternative: diff driver exit code: expected=0 actual=0
+[PASS] reference: all 200 valid inputs correct: expected='<list len 200>' actual='<list len 200>'
+[PASS] alternative: all 200 valid inputs correct: expected='<list len 200>' actual='<list len 200>'
+[PASS] error inputs: same behaviour: expected=['throws std::out_of_range', 'throws std::out_of_range', 'throws std::out_of_range', 'throws std::out_of_range'] actual=['throws std::out_of_range', 'throws std::out_of_range', 'throws std::out_of_range', 'throws std::out_of_range']
+[PASS] error inputs: std::out_of_range: expected=['throws std::out_of_range', 'throws std::out_of_range', 'throws std::out_of_range', 'throws std::out_of_range'] actual=['throws std::out_of_range', 'throws std::out_of_range', 'throws std::out_of_range', 'throws std::out_of_range']
+[PASS] reference: alloc driver compiles: expected=0 actual=0
+[PASS] reference: alloc driver exit code: expected=0 actual=0
+[PASS] reference: alloc driver computed blue-grey: expected=68 actual=68
+[PASS] alternative: alloc driver compiles: expected=0 actual=0
+[PASS] alternative: alloc driver exit code: expected=0 actual=0
+[PASS] alternative: alloc driver computed blue-grey: expected=68 actual=68
+[PASS] reference: value() does not allocate: expected=0 actual=0
+[PASS] alternative: value() does not allocate: expected=0 actual=0
+[PASS] alternative table uses more heap than reference: expected=True actual=True
+resources: {"reference": {"table_allocations": 1, "table_bytes": 240, "allocations_per_1000_value_calls": 0}, "alternative": {"table_allocations": 13, "table_bytes": 624, "allocations_per_1000_value_calls": 0}, "work_per_named_case": [{"input": "brown-black", "value": 10, "reference_string_compares": 3, "alternative_hash_lookups": 2}, {"input": "blue-grey", "value": 68, "reference_string_compares": 16, "alternative_hash_lookups": 2}, {"input": "yellow-violet", "value": 47, "reference_string_compares": 13, "alternative_hash_lookups": 2}]}
+[PASS] hints.md exists: expected=True actual=True
+[PASS] hint has an exercise-specific worked example: expected=True actual=True
+[PASS] hint covers representation and trade-off: expected=True actual=True
+[PASS] hint avoids a full solution listing: expected=False actual=False
+
+53 assertions, 0 failed
