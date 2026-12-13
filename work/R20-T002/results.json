@@ -1,0 +1,194 @@
+{
+  "assertions": [
+    {
+      "name": "base ref resolved",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "git show base test file exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "after: TEST_CASE count",
+      "expected": 9,
+      "actual": 9,
+      "pass": true
+    },
+    {
+      "name": "after: every TEST_CASE tagged with a UUID",
+      "expected": 9,
+      "actual": 9,
+      "pass": true
+    },
+    {
+      "name": "learner stub unchanged vs base",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "learner stub still unsolved",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "tools/course_checks/r20-t002.py exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "regeneration: no case dropped",
+      "expected": 9,
+      "actual": 9,
+      "pass": true
+    },
+    {
+      "name": "dotfiles copied",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "cmake configure exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "cmake build exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "test executable exists",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "test executable exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "non-zero test run",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "executed count == expected",
+      "expected": 9,
+      "actual": 9,
+      "pass": true
+    },
+    {
+      "name": "all executed cases pass",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "named case passes: not_divisible_by_4",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "named case passes: divisible_by_2_not_divisible_by_4",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "named case passes: divisible_by_4_not_divisible_by_100",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "inputs": {
+    "config": "exercises/practice/leap/.meta/config.json",
+    "solution": [
+      "leap.cpp",
+      "leap.h"
+    ],
+    "test": [
+      "leap_test.cpp"
+    ],
+    "example": [
+      ".meta/example.h"
+    ],
+    "base_ref": "git merge-base HEAD origin/main",
+    "base_commit": "6f428ebef6746c3e9c6dabc8166da8174c475279",
+    "substituted": [
+      ".meta/example.h -> leap.h"
+    ]
+  },
+  "tools": {
+    "python": "3.15.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "git": "git version 2.56.0"
+  },
+  "counts": {
+    "before": {
+      "test_cases": 6,
+      "uuid_tagged": 0
+    },
+    "after": {
+      "test_cases": 9,
+      "uuid_tagged": 9
+    }
+  },
+  "regeneration": {
+    "status": "pass",
+    "counts": {
+      "tests_toml_included": 9,
+      "tests_toml_total": 9,
+      "test_cases": 9
+    },
+    "configlet": {
+      "path": "~/NST-SnAI-Final/cpp/bin/configlet",
+      "version": "4.0.3"
+    },
+    "problem_specifications": {
+      "path": "~/Library/Caches/exercism/configlet/problem-specifications",
+      "commit": "81954f93026566a011560c8ae3a9a58f18c6b0fd"
+    },
+    "timestamp_lines_normalised": {
+      "exercises/practice/leap/.meta/tests.toml": {
+        "gen1": 0,
+        "gen2": 0,
+        "committed": 0
+      },
+      "exercises/practice/leap/leap_test.cpp": {
+        "gen1": 0,
+        "gen2": 0,
+        "committed": 0
+      }
+    }
+  },
+  "executed": {
+    "not_divisible_by_4": true,
+    "divisible_by_2_not_divisible_by_4": true,
+    "divisible_by_4_not_divisible_by_100": true,
+    "divisible_by_4_and_5_is_still_a_leap_year": true,
+    "divisible_by_100_not_divisible_by_400": true,
+    "divisible_by_100_but_not_by_3_is_still_not_a_leap_year": true,
+    "divisible_by_400": true,
+    "divisible_by_400_but_not_by_125_is_still_a_leap_year": true,
+    "divisible_by_200_not_divisible_by_400": true
+  },
+  "status": "pass",
+  "failures": []
+}

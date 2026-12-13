@@ -1,0 +1,42 @@
+[PASS] configlet available (run bin/fetch-configlet): expected=True actual=True
+[PASS] configlet cache refresh exit code: expected=0 actual=0
+[PASS] problem-specifications cache present: expected=0 actual=0
+[PASS] gen1: configlet sync --update exit code: expected=0 actual=0
+[PASS] gen1: configlet reports tests up to date: expected=True actual=True
+[PASS] gen2: configlet sync --update exit code: expected=0 actual=0
+[PASS] gen2: configlet reports tests up to date: expected=True actual=True
+[PASS] gen1 == gen2: exercises/practice/leap/.meta/tests.toml: expected=True actual=True
+[PASS] generated == committed: exercises/practice/leap/.meta/tests.toml: expected=True actual=True
+[PASS] gen1 == gen2: exercises/practice/leap/leap_test.cpp: expected=True actual=True
+[PASS] generated == committed: exercises/practice/leap/leap_test.cpp: expected=True actual=True
+[PASS] every TEST_CASE parsed (tagged, one REQUIRE): expected=9 actual=9
+[PASS] tagged UUIDs == included tests.toml UUIDs: expected=['42ee56ad-d3e6-48f1-8e3f-c84078d916fc', '4fe9b84c-8e65-489e-970b-856d60b8b78e', '57902c77-6fe9-40de-8302-587b5c27121e', '6466b30d-519c-438e-935d-388224ab5223', '78a7848f-9667-4192-ae53-87b30c9a02dd', '7fc6aed7-e63c-48f5-ae05-5fe182f60a5d', '9d70f938-537c-40a6-ba19-f50739ce8bac', 'ac227e82-ee82-4a09-9eb6-4f84331ffdb0', 'c30331f6-f9f6-4881-ad38-8ca8c12520c1'] actual=['42ee56ad-d3e6-48f1-8e3f-c84078d916fc', '4fe9b84c-8e65-489e-970b-856d60b8b78e', '57902c77-6fe9-40de-8302-587b5c27121e', '6466b30d-519c-438e-935d-388224ab5223', '78a7848f-9667-4192-ae53-87b30c9a02dd', '7fc6aed7-e63c-48f5-ae05-5fe182f60a5d', '9d70f938-537c-40a6-ba19-f50739ce8bac', 'ac227e82-ee82-4a09-9eb6-4f84331ffdb0', 'c30331f6-f9f6-4881-ad38-8ca8c12520c1']
+[PASS] 6466b30d has exactly one test: expected=1 actual=1
+[PASS] 6466b30d year matches canonical: expected=2015 actual=2015
+[PASS] 6466b30d expected matches canonical: expected=False actual=False
+[PASS] ac227e82 has exactly one test: expected=1 actual=1
+[PASS] ac227e82 year matches canonical: expected=1970 actual=1970
+[PASS] ac227e82 expected matches canonical: expected=False actual=False
+[PASS] 4fe9b84c has exactly one test: expected=1 actual=1
+[PASS] 4fe9b84c year matches canonical: expected=1996 actual=1996
+[PASS] 4fe9b84c expected matches canonical: expected=True actual=True
+[PASS] 7fc6aed7 has exactly one test: expected=1 actual=1
+[PASS] 7fc6aed7 year matches canonical: expected=1960 actual=1960
+[PASS] 7fc6aed7 expected matches canonical: expected=True actual=True
+[PASS] 78a7848f has exactly one test: expected=1 actual=1
+[PASS] 78a7848f year matches canonical: expected=2100 actual=2100
+[PASS] 78a7848f expected matches canonical: expected=False actual=False
+[PASS] 9d70f938 has exactly one test: expected=1 actual=1
+[PASS] 9d70f938 year matches canonical: expected=1900 actual=1900
+[PASS] 9d70f938 expected matches canonical: expected=False actual=False
+[PASS] 42ee56ad has exactly one test: expected=1 actual=1
+[PASS] 42ee56ad year matches canonical: expected=2000 actual=2000
+[PASS] 42ee56ad expected matches canonical: expected=True actual=True
+[PASS] 57902c77 has exactly one test: expected=1 actual=1
+[PASS] 57902c77 year matches canonical: expected=2400 actual=2400
+[PASS] 57902c77 expected matches canonical: expected=True actual=True
+[PASS] c30331f6 has exactly one test: expected=1 actual=1
+[PASS] c30331f6 year matches canonical: expected=1800 actual=1800
+[PASS] c30331f6 expected matches canonical: expected=False actual=False
+cases: 9 included in tests.toml, 9 TEST_CASEs
+40 assertions, 0 failed
