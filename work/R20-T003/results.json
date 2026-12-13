@@ -1,0 +1,343 @@
+{
+  "assertions": [
+    {
+      "name": "base ref resolved",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "learner stub unchanged vs base",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "learner stub still unsolved (source)",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "mutant differs beyond whitespace",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "formatting variant differs only in whitespace",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "original: cmake configure exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "original: test executable built",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "original: driver compiles",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "original: driver exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "formatting: edit applies exactly once",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "formatting: cmake configure exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "formatting: test executable built",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "formatting: driver compiles",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "formatting: driver exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "mutant: edit applies exactly once",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "mutant: cmake configure exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "mutant: test executable built",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "mutant: driver compiles",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "mutant: driver exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "stub: cmake configure exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "stub: test executable built",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "original: non-zero test run",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "original: executed case count",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "original: test executable exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "original: build (which runs the tests) exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "original: test_hello passes",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "original: driver output",
+      "expected": "length=13 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33",
+      "actual": "length=13 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33",
+      "pass": true
+    },
+    {
+      "name": "formatting: test executable exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "formatting: test_hello passes",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "formatting: driver output identical to original",
+      "expected": "length=13 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33",
+      "actual": "length=13 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33",
+      "pass": true
+    },
+    {
+      "name": "mutant: test executable exit code is non-zero",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "mutant: test_hello fails",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "mutant: failing assertion is the REQUIRE in test_hello",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "mutant: driver output differs from original",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "mutant: driver shows one extra byte (10 = newline)",
+      "expected": "length=14 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33 10",
+      "actual": "length=14 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33 10",
+      "pass": true
+    },
+    {
+      "name": "stub: test_hello fails",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "hints.md exists",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "hints.md explains the exact-match contract",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "hints.md gives a diagnostic",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "hints.md does not publish the reference body",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "maintenance page records mutant and rejecting test",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "inputs": {
+    "config": "exercises/practice/hello-world/.meta/config.json",
+    "solution": [
+      "hello_world.cpp",
+      "hello_world.h"
+    ],
+    "test": [
+      "hello_world_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ],
+    "mutant": {
+      "id": "M1-trailing-newline",
+      "file": ".meta/example.cpp",
+      "find": "return \"Hello, World!\";",
+      "replace": "return \"Hello, World!\\n\";",
+      "kind": "output construction: append a line terminator to the returned string"
+    },
+    "formatting_variant": {
+      "find": "string hello() { return \"Hello, World!\"; }",
+      "replace": "string hello()\n{\n    return \"Hello, World!\";\n}"
+    },
+    "driver_input": "hello_world::hello() (no arguments)",
+    "base_ref": "git merge-base HEAD origin/main",
+    "base_commit": "6f428ebef6746c3e9c6dabc8166da8174c475279"
+  },
+  "tools": {
+    "python": "3.15.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "git": "git version 2.56.0"
+  },
+  "runs": {
+    "original": {
+      "test_executable_exit": 0,
+      "build_exit": 0,
+      "cases": {
+        "test_hello": {
+          "pass": true,
+          "failed_expressions": []
+        }
+      },
+      "driver_output": "length=13 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33"
+    },
+    "formatting": {
+      "test_executable_exit": 0,
+      "build_exit": 0,
+      "cases": {
+        "test_hello": {
+          "pass": true,
+          "failed_expressions": []
+        }
+      },
+      "driver_output": "length=13 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33"
+    },
+    "mutant": {
+      "test_executable_exit": 1,
+      "build_exit": 2,
+      "cases": {
+        "test_hello": {
+          "pass": false,
+          "failed_expressions": [
+            {
+              "original": "hello_world::hello() == \"Hello, World!\"",
+              "expanded": "\"Hello, World!\n\"\n==\n\"Hello, World!\""
+            }
+          ]
+        }
+      },
+      "driver_output": "length=14 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33 10"
+    },
+    "stub": {
+      "test_executable_exit": 1,
+      "build_exit": 2,
+      "cases": {
+        "test_hello": {
+          "pass": false,
+          "failed_expressions": [
+            {
+              "original": "hello_world::hello() == \"Hello, World!\"",
+              "expanded": "\"Goodbye, Mars!\" == \"Hello, World!\""
+            }
+          ]
+        }
+      },
+      "driver_output": null
+    }
+  },
+  "status": "pass",
+  "failures": []
+}
