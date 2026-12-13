@@ -1,0 +1,955 @@
+{
+  "assertions": [
+    {
+      "name": "base ref resolved",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "learner stub unchanged vs base",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "learner stub still unsolved",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "complexity comment adjacent to check",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "example.cpp change is comment-only",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "flat/10000: length == n",
+      "expected": 10000,
+      "actual": 10000,
+      "pass": true
+    },
+    {
+      "name": "flat/10000: model result matches construction",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "nested/10000: length == n",
+      "expected": 10000,
+      "actual": 10000,
+      "pass": true
+    },
+    {
+      "name": "nested/10000: model result matches construction",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "text/10000: length == n",
+      "expected": 10000,
+      "actual": 10000,
+      "pass": true
+    },
+    {
+      "name": "text/10000: model result matches construction",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/10000: length == n",
+      "expected": 10000,
+      "actual": 10000,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/10000: model result matches construction",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "flat/100000: length == n",
+      "expected": 100000,
+      "actual": 100000,
+      "pass": true
+    },
+    {
+      "name": "flat/100000: model result matches construction",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "nested/100000: length == n",
+      "expected": 100000,
+      "actual": 100000,
+      "pass": true
+    },
+    {
+      "name": "nested/100000: model result matches construction",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "text/100000: length == n",
+      "expected": 100000,
+      "actual": 100000,
+      "pass": true
+    },
+    {
+      "name": "text/100000: model result matches construction",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/100000: length == n",
+      "expected": 100000,
+      "actual": 100000,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/100000: model result matches construction",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "flat/1000000: length == n",
+      "expected": 1000000,
+      "actual": 1000000,
+      "pass": true
+    },
+    {
+      "name": "flat/1000000: model result matches construction",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "nested/1000000: length == n",
+      "expected": 1000000,
+      "actual": 1000000,
+      "pass": true
+    },
+    {
+      "name": "nested/1000000: model result matches construction",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "text/1000000: length == n",
+      "expected": 1000000,
+      "actual": 1000000,
+      "pass": true
+    },
+    {
+      "name": "text/1000000: model result matches construction",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/1000000: length == n",
+      "expected": 1000000,
+      "actual": 1000000,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/1000000: model result matches construction",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "flat/10000: every character scanned once (linear)",
+      "expected": 10000,
+      "actual": 10000,
+      "pass": true
+    },
+    {
+      "name": "flat/10000: pushes + pops + ignored <= n",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "nested/10000: every character scanned once (linear)",
+      "expected": 10000,
+      "actual": 10000,
+      "pass": true
+    },
+    {
+      "name": "nested/10000: pushes + pops + ignored <= n",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "text/10000: every character scanned once (linear)",
+      "expected": 10000,
+      "actual": 10000,
+      "pass": true
+    },
+    {
+      "name": "text/10000: pushes + pops + ignored <= n",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/10000: every character scanned once (linear)",
+      "expected": 10000,
+      "actual": 10000,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/10000: pushes + pops + ignored <= n",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "flat/100000: every character scanned once (linear)",
+      "expected": 100000,
+      "actual": 100000,
+      "pass": true
+    },
+    {
+      "name": "flat/100000: pushes + pops + ignored <= n",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "nested/100000: every character scanned once (linear)",
+      "expected": 100000,
+      "actual": 100000,
+      "pass": true
+    },
+    {
+      "name": "nested/100000: pushes + pops + ignored <= n",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "text/100000: every character scanned once (linear)",
+      "expected": 100000,
+      "actual": 100000,
+      "pass": true
+    },
+    {
+      "name": "text/100000: pushes + pops + ignored <= n",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/100000: every character scanned once (linear)",
+      "expected": 100000,
+      "actual": 100000,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/100000: pushes + pops + ignored <= n",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "flat/1000000: every character scanned once (linear)",
+      "expected": 1000000,
+      "actual": 1000000,
+      "pass": true
+    },
+    {
+      "name": "flat/1000000: pushes + pops + ignored <= n",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "nested/1000000: every character scanned once (linear)",
+      "expected": 1000000,
+      "actual": 1000000,
+      "pass": true
+    },
+    {
+      "name": "nested/1000000: pushes + pops + ignored <= n",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "text/1000000: every character scanned once (linear)",
+      "expected": 1000000,
+      "actual": 1000000,
+      "pass": true
+    },
+    {
+      "name": "text/1000000: pushes + pops + ignored <= n",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/1000000: every character scanned once (linear)",
+      "expected": 1000000,
+      "actual": 1000000,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/1000000: pushes + pops + ignored <= n",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "dotfiles copied",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "cmake configure exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "cmake build exit code (also runs tests)",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "test executable exists",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "test executable exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "non-zero test run",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "executed count == expected",
+      "expected": 20,
+      "actual": 20,
+      "pass": true
+    },
+    {
+      "name": "all executed cases pass",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "named case passes: paired_square_brackets",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "named case passes: empty_string",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "named case passes: unpaired_brackets",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "benchmark driver compiles (-O2)",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "driver exit code on empty input",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "benchmark driver exit code (results asserted before timing)",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "one timing line per input",
+      "expected": 12,
+      "actual": 12,
+      "pass": true
+    },
+    {
+      "name": "flat/10000: check() result",
+      "expected": "1",
+      "actual": "1",
+      "pass": true
+    },
+    {
+      "name": "flat/10000: 7 repetitions",
+      "expected": 7,
+      "actual": 7,
+      "pass": true
+    },
+    {
+      "name": "nested/10000: check() result",
+      "expected": "1",
+      "actual": "1",
+      "pass": true
+    },
+    {
+      "name": "nested/10000: 7 repetitions",
+      "expected": 7,
+      "actual": 7,
+      "pass": true
+    },
+    {
+      "name": "text/10000: check() result",
+      "expected": "1",
+      "actual": "1",
+      "pass": true
+    },
+    {
+      "name": "text/10000: 7 repetitions",
+      "expected": 7,
+      "actual": 7,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/10000: check() result",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/10000: 7 repetitions",
+      "expected": 7,
+      "actual": 7,
+      "pass": true
+    },
+    {
+      "name": "flat/100000: check() result",
+      "expected": "1",
+      "actual": "1",
+      "pass": true
+    },
+    {
+      "name": "flat/100000: 7 repetitions",
+      "expected": 7,
+      "actual": 7,
+      "pass": true
+    },
+    {
+      "name": "nested/100000: check() result",
+      "expected": "1",
+      "actual": "1",
+      "pass": true
+    },
+    {
+      "name": "nested/100000: 7 repetitions",
+      "expected": 7,
+      "actual": 7,
+      "pass": true
+    },
+    {
+      "name": "text/100000: check() result",
+      "expected": "1",
+      "actual": "1",
+      "pass": true
+    },
+    {
+      "name": "text/100000: 7 repetitions",
+      "expected": 7,
+      "actual": 7,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/100000: check() result",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/100000: 7 repetitions",
+      "expected": 7,
+      "actual": 7,
+      "pass": true
+    },
+    {
+      "name": "flat/1000000: check() result",
+      "expected": "1",
+      "actual": "1",
+      "pass": true
+    },
+    {
+      "name": "flat/1000000: 7 repetitions",
+      "expected": 7,
+      "actual": 7,
+      "pass": true
+    },
+    {
+      "name": "nested/1000000: check() result",
+      "expected": "1",
+      "actual": "1",
+      "pass": true
+    },
+    {
+      "name": "nested/1000000: 7 repetitions",
+      "expected": 7,
+      "actual": 7,
+      "pass": true
+    },
+    {
+      "name": "text/1000000: check() result",
+      "expected": "1",
+      "actual": "1",
+      "pass": true
+    },
+    {
+      "name": "text/1000000: 7 repetitions",
+      "expected": 7,
+      "actual": 7,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/1000000: check() result",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "late_mismatch/1000000: 7 repetitions",
+      "expected": 7,
+      "actual": 7,
+      "pass": true
+    },
+    {
+      "name": "flat: ns/char stays within 4.0x across sizes (linear)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "nested: ns/char stays within 4.0x across sizes (linear)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "text: ns/char stays within 4.0x across sizes (linear)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "late_mismatch: ns/char stays within 4.0x across sizes (linear)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "maintenance page covers sizes, operations, timings and limits",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "inputs": {
+    "config": "exercises/practice/matching-brackets/.meta/config.json",
+    "solution": [
+      "matching_brackets.cpp",
+      "matching_brackets.h"
+    ],
+    "test": [
+      "matching_brackets_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ],
+    "size_definition": "n = number of characters in `expression`",
+    "sizes": [
+      10000,
+      100000,
+      1000000
+    ],
+    "repetitions": 7,
+    "shapes": [
+      "flat",
+      "nested",
+      "text",
+      "late_mismatch"
+    ],
+    "base_ref": "git merge-base HEAD origin/main",
+    "base_commit": "6f428ebef6746c3e9c6dabc8166da8174c475279"
+  },
+  "tools": {
+    "python": "3.15.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "git": "git version 2.56.0"
+  },
+  "operation_counts": [
+    {
+      "shape": "flat",
+      "n": 10000,
+      "expected": true,
+      "chars_scanned": 10000,
+      "pushes": 5000,
+      "pops": 5000,
+      "max_depth": 1,
+      "ignored": 0
+    },
+    {
+      "shape": "nested",
+      "n": 10000,
+      "expected": true,
+      "chars_scanned": 10000,
+      "pushes": 5000,
+      "pops": 5000,
+      "max_depth": 5000,
+      "ignored": 0
+    },
+    {
+      "shape": "text",
+      "n": 10000,
+      "expected": true,
+      "chars_scanned": 10000,
+      "pushes": 1200,
+      "pops": 1200,
+      "max_depth": 2,
+      "ignored": 7600
+    },
+    {
+      "shape": "late_mismatch",
+      "n": 10000,
+      "expected": false,
+      "chars_scanned": 10000,
+      "pushes": 5000,
+      "pops": 4999,
+      "max_depth": 4999,
+      "ignored": 0
+    },
+    {
+      "shape": "flat",
+      "n": 100000,
+      "expected": true,
+      "chars_scanned": 100000,
+      "pushes": 50000,
+      "pops": 50000,
+      "max_depth": 1,
+      "ignored": 0
+    },
+    {
+      "shape": "nested",
+      "n": 100000,
+      "expected": true,
+      "chars_scanned": 100000,
+      "pushes": 50000,
+      "pops": 50000,
+      "max_depth": 50000,
+      "ignored": 0
+    },
+    {
+      "shape": "text",
+      "n": 100000,
+      "expected": true,
+      "chars_scanned": 100000,
+      "pushes": 12000,
+      "pops": 12000,
+      "max_depth": 2,
+      "ignored": 76000
+    },
+    {
+      "shape": "late_mismatch",
+      "n": 100000,
+      "expected": false,
+      "chars_scanned": 100000,
+      "pushes": 50000,
+      "pops": 49999,
+      "max_depth": 49999,
+      "ignored": 0
+    },
+    {
+      "shape": "flat",
+      "n": 1000000,
+      "expected": true,
+      "chars_scanned": 1000000,
+      "pushes": 500000,
+      "pops": 500000,
+      "max_depth": 1,
+      "ignored": 0
+    },
+    {
+      "shape": "nested",
+      "n": 1000000,
+      "expected": true,
+      "chars_scanned": 1000000,
+      "pushes": 500000,
+      "pops": 500000,
+      "max_depth": 500000,
+      "ignored": 0
+    },
+    {
+      "shape": "text",
+      "n": 1000000,
+      "expected": true,
+      "chars_scanned": 1000000,
+      "pushes": 120000,
+      "pops": 120000,
+      "max_depth": 2,
+      "ignored": 760000
+    },
+    {
+      "shape": "late_mismatch",
+      "n": 1000000,
+      "expected": false,
+      "chars_scanned": 1000000,
+      "pushes": 500000,
+      "pops": 499999,
+      "max_depth": 499999,
+      "ignored": 0
+    }
+  ],
+  "executed": {
+    "paired_square_brackets": true,
+    "empty_string": true,
+    "unpaired_brackets": true,
+    "wrong_ordered_brackets": true,
+    "wrong_closing_bracket": true,
+    "paired_with_whitespace": true,
+    "partially_paired_brackets": true,
+    "simple_nested_brackets": true,
+    "several_paired_brackets": true,
+    "paired_nested_brackets": true,
+    "unopened_closing_brackets": true,
+    "unpaired_nested_brackets": true,
+    "paired_wrong_nested_brackets": true,
+    "paired_and_wrong_nested_brackets_but_innermost_are_correct": true,
+    "paired_incomplete_brackets": true,
+    "too_many_closing_brackets": true,
+    "early_unexpected_brackets": true,
+    "early_mismatched_brackets": true,
+    "math_expression": true,
+    "complex_latex_expression": true
+  },
+  "non_algorithm_time": {
+    "compile_seconds": 0.425,
+    "process_startup_median_ms": 2.347
+  },
+  "timings": [
+    {
+      "shape": "flat",
+      "n": 10000,
+      "repetitions_ns": [
+        29750,
+        29666,
+        29625,
+        29625,
+        29625,
+        29625,
+        29709
+      ],
+      "median_ns": 29625,
+      "median_ns_per_char": 2.962
+    },
+    {
+      "shape": "nested",
+      "n": 10000,
+      "repetitions_ns": [
+        25042,
+        25083,
+        25000,
+        24959,
+        25000,
+        25000,
+        25000
+      ],
+      "median_ns": 25000,
+      "median_ns_per_char": 2.5
+    },
+    {
+      "shape": "text",
+      "n": 10000,
+      "repetitions_ns": [
+        26334,
+        26417,
+        26334,
+        26375,
+        26458,
+        26333,
+        26375
+      ],
+      "median_ns": 26375,
+      "median_ns_per_char": 2.638
+    },
+    {
+      "shape": "late_mismatch",
+      "n": 10000,
+      "repetitions_ns": [
+        25084,
+        25083,
+        25000,
+        25084,
+        25084,
+        25000,
+        25042
+      ],
+      "median_ns": 25083,
+      "median_ns_per_char": 2.508
+    },
+    {
+      "shape": "flat",
+      "n": 100000,
+      "repetitions_ns": [
+        236500,
+        236459,
+        236458,
+        236416,
+        241250,
+        236459,
+        241042
+      ],
+      "median_ns": 236459,
+      "median_ns_per_char": 2.365
+    },
+    {
+      "shape": "nested",
+      "n": 100000,
+      "repetitions_ns": [
+        240875,
+        240916,
+        240875,
+        243750,
+        240833,
+        240833,
+        240792
+      ],
+      "median_ns": 240875,
+      "median_ns_per_char": 2.409
+    },
+    {
+      "shape": "text",
+      "n": 100000,
+      "repetitions_ns": [
+        230500,
+        230417,
+        235625,
+        236667,
+        243875,
+        243083,
+        233167
+      ],
+      "median_ns": 235625,
+      "median_ns_per_char": 2.356
+    },
+    {
+      "shape": "late_mismatch",
+      "n": 100000,
+      "repetitions_ns": [
+        219208,
+        219292,
+        219208,
+        224833,
+        219000,
+        226417,
+        223750
+      ],
+      "median_ns": 219292,
+      "median_ns_per_char": 2.193
+    },
+    {
+      "shape": "flat",
+      "n": 1000000,
+      "repetitions_ns": [
+        2175333,
+        2184125,
+        2185500,
+        2300333,
+        2431250,
+        2416250,
+        2482709
+      ],
+      "median_ns": 2300333,
+      "median_ns_per_char": 2.3
+    },
+    {
+      "shape": "nested",
+      "n": 1000000,
+      "repetitions_ns": [
+        2167333,
+        2181625,
+        2117541,
+        2172041,
+        2219750,
+        2216500,
+        2187375
+      ],
+      "median_ns": 2181625,
+      "median_ns_per_char": 2.182
+    },
+    {
+      "shape": "text",
+      "n": 1000000,
+      "repetitions_ns": [
+        2319333,
+        2317000,
+        2274042,
+        2239917,
+        2293875,
+        2251041,
+        2288625
+      ],
+      "median_ns": 2288625,
+      "median_ns_per_char": 2.289
+    },
+    {
+      "shape": "late_mismatch",
+      "n": 1000000,
+      "repetitions_ns": [
+        2244917,
+        2193209,
+        2221584,
+        2210916,
+        2227584,
+        2240583,
+        2132334
+      ],
+      "median_ns": 2221584,
+      "median_ns_per_char": 2.222
+    }
+  ],
+  "status": "pass",
+  "failures": []
+}
