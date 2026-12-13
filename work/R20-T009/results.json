@@ -1,0 +1,329 @@
+{
+  "assertions": [
+    {
+      "name": "base ref resolved",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "learner stub unchanged vs base",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "TEST_CASE count == included tests.toml cases",
+      "expected": 12,
+      "actual": 12,
+      "pass": true
+    },
+    {
+      "name": "real-reference: runner exit status",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "real-reference: learner hashes identical before/after",
+      "expected": {
+        "high_scores.cpp": "682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff",
+        "high_scores.h": "d4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962",
+        "high_scores_test.cpp": "481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61"
+      },
+      "actual": {
+        "high_scores.cpp": "682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff",
+        "high_scores.h": "d4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962",
+        "high_scores_test.cpp": "481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61"
+      },
+      "pass": true
+    },
+    {
+      "name": "real-reference: temporary directory removed",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "real-reference: executed case count",
+      "expected": 12,
+      "actual": 12,
+      "pass": true
+    },
+    {
+      "name": "real-reference: non-zero test run",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "real-reference: all cases pass",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "real-reference: named case passes: List of scores",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "real-reference: named case passes: Latest score",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "real-reference: named case passes: Personal best",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "failing reference: mutation applies once",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "failing-reference: runner exit status",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "failing-reference: learner hashes identical before/after",
+      "expected": {
+        "high_scores.cpp": "682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff",
+        "high_scores.h": "d4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962",
+        "high_scores_test.cpp": "481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61"
+      },
+      "actual": {
+        "high_scores.cpp": "682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff",
+        "high_scores.h": "d4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962",
+        "high_scores_test.cpp": "481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61"
+      },
+      "pass": true
+    },
+    {
+      "name": "failing-reference: temporary directory removed",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "failing-reference: executed case count",
+      "expected": 12,
+      "actual": 12,
+      "pass": true
+    },
+    {
+      "name": "failing-reference: 'Latest score' is among the failures",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "empty-selection: runner exit status",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "name": "empty-selection: learner hashes identical before/after",
+      "expected": {
+        "high_scores.cpp": "682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff",
+        "high_scores.h": "d4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962",
+        "high_scores_test.cpp": "481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61"
+      },
+      "actual": {
+        "high_scores.cpp": "682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff",
+        "high_scores.h": "d4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962",
+        "high_scores_test.cpp": "481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61"
+      },
+      "pass": true
+    },
+    {
+      "name": "empty-selection: temporary directory removed",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "empty-selection: executed case count",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "learner-stub: runner exit status",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "learner-stub: learner hashes identical before/after",
+      "expected": {
+        "high_scores.cpp": "682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff",
+        "high_scores.h": "d4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962",
+        "high_scores_test.cpp": "481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61"
+      },
+      "actual": {
+        "high_scores.cpp": "682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff",
+        "high_scores.h": "d4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962",
+        "high_scores_test.cpp": "481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61"
+      },
+      "pass": true
+    },
+    {
+      "name": "learner-stub: temporary directory removed",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "learner-stub: executed case count",
+      "expected": 12,
+      "actual": 12,
+      "pass": true
+    },
+    {
+      "name": "learner-stub: some cases fail (unsolved)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "interrupted: signal sent while the runner was still working",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "interrupted: runner exit status",
+      "expected": 130,
+      "actual": 130,
+      "pass": true
+    },
+    {
+      "name": "interrupted: learner hashes identical before/after",
+      "expected": {
+        "high_scores.cpp": "682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff",
+        "high_scores.h": "d4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962",
+        "high_scores_test.cpp": "481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61"
+      },
+      "actual": {
+        "high_scores.cpp": "682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff",
+        "high_scores.h": "d4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962",
+        "high_scores_test.cpp": "481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61"
+      },
+      "pass": true
+    },
+    {
+      "name": "interrupted: temporary directory removed",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "maintenance page documents the command and requirements",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "scenarios": {
+    "real-reference": {
+      "args": [],
+      "exit": 0,
+      "stdout": "workdir: <tmp>/r20-t009-XXXX\nexecuted 12 case(s), passed 12, failed 0\n",
+      "executed": 12,
+      "failed": []
+    },
+    "failing-reference": {
+      "args": [
+        "--reference-dir",
+        "<tmp>/r20-t009-XXXX/failing-reference"
+      ],
+      "exit": 1,
+      "stdout": "workdir: <tmp>/r20-t009-XXXX\nexecuted 12 case(s), passed 9, failed 3\n  FAILED: Latest score\n  FAILED: Latest score after personal top scores\n  FAILED: Latest score after personal best\n",
+      "executed": 12,
+      "failed": [
+        "Latest score",
+        "Latest score after personal top scores",
+        "Latest score after personal best"
+      ]
+    },
+    "empty-selection": {
+      "args": [
+        "--filter",
+        "[no-such-tag]"
+      ],
+      "exit": 2,
+      "stdout": "workdir: <tmp>/r20-t009-XXXX\nexecuted 0 case(s), passed 0, failed 0\nno test cases ran\n",
+      "executed": 0,
+      "failed": []
+    },
+    "learner-stub": {
+      "args": [
+        "--stub"
+      ],
+      "exit": 1,
+      "stdout": "workdir: <tmp>/r20-t009-XXXX\nexecuted 12 case(s), passed 0, failed 12\n  FAILED: List of scores\n  FAILED: Latest score\n  FAILED: Personal best\n  FAILED: Personal top three from a list of scores\n  FAILED: Personal top highest to lowest\n  FAILED: Personal top when there is a tie\n  FAILED: Personal top when there are less than 3\n  FAILED: Personal top when there is only one\n  FAILED: Latest score after personal top scores\n  FAILED: Scores after personal top scores\n  FAILED: Latest score after personal best\n  FAILED: Scores after personal best\n",
+      "executed": 12,
+      "failed": [
+        "List of scores",
+        "Latest score",
+        "Personal best",
+        "Personal top three from a list of scores",
+        "Personal top highest to lowest",
+        "Personal top when there is a tie",
+        "Personal top when there are less than 3",
+        "Personal top when there is only one",
+        "Latest score after personal top scores",
+        "Scores after personal top scores",
+        "Latest score after personal best",
+        "Scores after personal best"
+      ]
+    },
+    "interrupted": {
+      "exit": 130,
+      "stdout": "workdir: <tmp>/r20-t009-XXXX\ninterrupted by SIGINT\n"
+    }
+  },
+  "inputs": {
+    "config": "exercises/practice/high-scores/.meta/config.json",
+    "files": {
+      "solution": [
+        "high_scores.cpp",
+        "high_scores.h"
+      ],
+      "test": [
+        "high_scores_test.cpp"
+      ],
+      "example": [
+        ".meta/example.cpp",
+        ".meta/example.h"
+      ]
+    },
+    "runner": "tools/course_checks/r20-t009.py",
+    "failing_mutation": [
+      "int HighScores::latest_score() { return scores.back(); }",
+      "int HighScores::latest_score() { return scores.front(); }"
+    ],
+    "test_cases_in_file": 12,
+    "tests_toml_included": 12,
+    "base_ref": "git merge-base HEAD origin/main",
+    "base_commit": "6f428ebef6746c3e9c6dabc8166da8174c475279"
+  },
+  "tools": {
+    "python": "3.15.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "git": "git version 2.56.0"
+  },
+  "status": "pass",
+  "failures": []
+}
