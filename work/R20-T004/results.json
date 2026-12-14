@@ -1,0 +1,616 @@
+{
+  "assertions": [
+    {
+      "name": "base ref resolved",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "base example.cpp readable",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "only .meta/example.cpp changed in the exercise",
+      "expected": [
+        "exercises/practice/rail-fence-cipher/.meta/example.cpp"
+      ],
+      "actual": [
+        "exercises/practice/rail-fence-cipher/.meta/example.cpp"
+      ],
+      "pass": true
+    },
+    {
+      "name": "example.h unchanged (public API)",
+      "expected": "#pragma once\n\n#include <string>\n\nnamespace rail_fence_cipher {\n\nstd::string encode(const std::string& plaintext, int num_rails);\nstd::string decode(const std::string& ciphertext, int num_rails);\n\n}  // namespace rail_fence_cipher\n",
+      "actual": "#pragma once\n\n#include <string>\n\nnamespace rail_fence_cipher {\n\nstd::string encode(const std::string& plaintext, int num_rails);\nstd::string decode(const std::string& ciphertext, int num_rails);\n\n}  // namespace rail_fence_cipher\n",
+      "pass": true
+    },
+    {
+      "name": "same #include set (no new dependency)",
+      "expected": [
+        "#include \"rail_fence_cipher.h\""
+      ],
+      "actual": [
+        "#include \"rail_fence_cipher.h\""
+      ],
+      "pass": true
+    },
+    {
+      "name": "same function signatures",
+      "expected": [
+        "std::string decode(const std::string& ciphertext, int num_rails)",
+        "std::string encode(const std::string& plaintext, int num_rails)"
+      ],
+      "actual": [
+        "std::string decode(const std::string& ciphertext, int num_rails)",
+        "std::string encode(const std::string& plaintext, int num_rails)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "refactor touches encode only (decode body identical)",
+      "expected": "(const std::string& ciphertext, int num_rails) {\n    if (num_rails <= 1) return ciphertext;\n\n    const auto stride = num_rails * 2 - 2;\n    const auto length = ciphertext.size();\n\n    std::string result(length, ' ');\n    auto src = ciphertext.cbegin();\n\n    for (int rail = 0; rail < num_rails; ++rail) {\n        for (size_t pos = rail; pos < length; pos += stride) {\n            result[pos] = *src++;\n            if (0 < rail && rail < num_rails - 1) {\n                size_t next_pos = pos + stride - rail * 2;\n                if (next_pos < length) result[next_pos] = *src++;\n            }\n        }\n    }\n\n    return result;\n}\n\n}  // namespace rail_fence_cipher\n",
+      "actual": "(const std::string& ciphertext, int num_rails) {\n    if (num_rails <= 1) return ciphertext;\n\n    const auto stride = num_rails * 2 - 2;\n    const auto length = ciphertext.size();\n\n    std::string result(length, ' ');\n    auto src = ciphertext.cbegin();\n\n    for (int rail = 0; rail < num_rails; ++rail) {\n        for (size_t pos = rail; pos < length; pos += stride) {\n            result[pos] = *src++;\n            if (0 < rail && rail < num_rails - 1) {\n                size_t next_pos = pos + stride - rail * 2;\n                if (next_pos < length) result[next_pos] = *src++;\n            }\n        }\n    }\n\n    return result;\n}\n\n}  // namespace rail_fence_cipher\n",
+      "pass": true
+    },
+    {
+      "name": "invariant comment present in encode",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "learner stub unchanged vs base",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "trace model reproduces 'encode with two rails'",
+      "expected": "XXXXXXXXXOOOOOOOOO",
+      "actual": "XXXXXXXXXOOOOOOOOO",
+      "pass": true
+    },
+    {
+      "name": "trace model reproduces 'encode with three rails'",
+      "expected": "WECRLTEERDSOEEFEAOCAIVDEN",
+      "actual": "WECRLTEERDSOEEFEAOCAIVDEN",
+      "pass": true
+    },
+    {
+      "name": "trace model reproduces 'encode with ending in the middle'",
+      "expected": "ESXIEECSR",
+      "actual": "ESXIEECSR",
+      "pass": true
+    },
+    {
+      "name": "before: driver compiles",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "after: driver compiles",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "before driver exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "after driver exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "differential: one output per input (before)",
+      "expected": 498,
+      "actual": 498,
+      "pass": true
+    },
+    {
+      "name": "differential: before == after on every input",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "dotfiles copied",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "cmake configure exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "cmake build exit code (also runs tests)",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "test executable exists",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "test executable exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "learner stub still unsolved (build+tests fail)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "non-zero test run",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "executed count == expected",
+      "expected": 6,
+      "actual": 6,
+      "pass": true
+    },
+    {
+      "name": "all executed cases pass",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "named case passes: encode with two rails",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "named case passes: encode with three rails",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "named case passes: encode with ending in the middle",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "inputs": {
+    "config": "exercises/practice/rail-fence-cipher/.meta/config.json",
+    "solution": [
+      "rail_fence_cipher.cpp",
+      "rail_fence_cipher.h"
+    ],
+    "test": [
+      "rail_fence_cipher_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ],
+    "base_ref": "git merge-base HEAD origin/main",
+    "base_commit": "6f428ebef6746c3e9c6dabc8166da8174c475279"
+  },
+  "tools": {
+    "python": "3.15.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "git": "git version 2.56.0"
+  },
+  "trace": {
+    "encode with two rails": {
+      "input": "XOXOXOXOXOXOXOXOXO",
+      "rails": 2,
+      "cycle": 2,
+      "expected": "XXXXXXXXXOOOOOOOOO",
+      "rows": [
+        {
+          "rail": 0,
+          "is_middle_rail": false,
+          "picks": [
+            [
+              "down",
+              0,
+              "X"
+            ],
+            [
+              "down",
+              2,
+              "X"
+            ],
+            [
+              "down",
+              4,
+              "X"
+            ],
+            [
+              "down",
+              6,
+              "X"
+            ],
+            [
+              "down",
+              8,
+              "X"
+            ],
+            [
+              "down",
+              10,
+              "X"
+            ],
+            [
+              "down",
+              12,
+              "X"
+            ],
+            [
+              "down",
+              14,
+              "X"
+            ],
+            [
+              "down",
+              16,
+              "X"
+            ]
+          ]
+        },
+        {
+          "rail": 1,
+          "is_middle_rail": false,
+          "picks": [
+            [
+              "down",
+              1,
+              "O"
+            ],
+            [
+              "down",
+              3,
+              "O"
+            ],
+            [
+              "down",
+              5,
+              "O"
+            ],
+            [
+              "down",
+              7,
+              "O"
+            ],
+            [
+              "down",
+              9,
+              "O"
+            ],
+            [
+              "down",
+              11,
+              "O"
+            ],
+            [
+              "down",
+              13,
+              "O"
+            ],
+            [
+              "down",
+              15,
+              "O"
+            ],
+            [
+              "down",
+              17,
+              "O"
+            ]
+          ]
+        }
+      ]
+    },
+    "encode with three rails": {
+      "input": "WEAREDISCOVEREDFLEEATONCE",
+      "rails": 3,
+      "cycle": 4,
+      "expected": "WECRLTEERDSOEEFEAOCAIVDEN",
+      "rows": [
+        {
+          "rail": 0,
+          "is_middle_rail": false,
+          "picks": [
+            [
+              "down",
+              0,
+              "W"
+            ],
+            [
+              "down",
+              4,
+              "E"
+            ],
+            [
+              "down",
+              8,
+              "C"
+            ],
+            [
+              "down",
+              12,
+              "R"
+            ],
+            [
+              "down",
+              16,
+              "L"
+            ],
+            [
+              "down",
+              20,
+              "T"
+            ],
+            [
+              "down",
+              24,
+              "E"
+            ]
+          ]
+        },
+        {
+          "rail": 1,
+          "is_middle_rail": true,
+          "picks": [
+            [
+              "down",
+              1,
+              "E"
+            ],
+            [
+              "up",
+              3,
+              "R"
+            ],
+            [
+              "down",
+              5,
+              "D"
+            ],
+            [
+              "up",
+              7,
+              "S"
+            ],
+            [
+              "down",
+              9,
+              "O"
+            ],
+            [
+              "up",
+              11,
+              "E"
+            ],
+            [
+              "down",
+              13,
+              "E"
+            ],
+            [
+              "up",
+              15,
+              "F"
+            ],
+            [
+              "down",
+              17,
+              "E"
+            ],
+            [
+              "up",
+              19,
+              "A"
+            ],
+            [
+              "down",
+              21,
+              "O"
+            ],
+            [
+              "up",
+              23,
+              "C"
+            ]
+          ]
+        },
+        {
+          "rail": 2,
+          "is_middle_rail": false,
+          "picks": [
+            [
+              "down",
+              2,
+              "A"
+            ],
+            [
+              "down",
+              6,
+              "I"
+            ],
+            [
+              "down",
+              10,
+              "V"
+            ],
+            [
+              "down",
+              14,
+              "D"
+            ],
+            [
+              "down",
+              18,
+              "E"
+            ],
+            [
+              "down",
+              22,
+              "N"
+            ]
+          ]
+        }
+      ]
+    },
+    "encode with ending in the middle": {
+      "input": "EXERCISES",
+      "rails": 4,
+      "cycle": 6,
+      "expected": "ESXIEECSR",
+      "rows": [
+        {
+          "rail": 0,
+          "is_middle_rail": false,
+          "picks": [
+            [
+              "down",
+              0,
+              "E"
+            ],
+            [
+              "down",
+              6,
+              "S"
+            ]
+          ]
+        },
+        {
+          "rail": 1,
+          "is_middle_rail": true,
+          "picks": [
+            [
+              "down",
+              1,
+              "X"
+            ],
+            [
+              "up",
+              5,
+              "I"
+            ],
+            [
+              "down",
+              7,
+              "E"
+            ]
+          ]
+        },
+        {
+          "rail": 2,
+          "is_middle_rail": true,
+          "picks": [
+            [
+              "down",
+              2,
+              "E"
+            ],
+            [
+              "up",
+              4,
+              "C"
+            ],
+            [
+              "down",
+              8,
+              "S"
+            ]
+          ]
+        },
+        {
+          "rail": 3,
+          "is_middle_rail": false,
+          "picks": [
+            [
+              "down",
+              3,
+              "R"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "differential": {
+    "inputs": 498,
+    "test_inputs": [
+      "2\tXOXOXOXOXOXOXOXOXO",
+      "3\tTEITELHDVLSNHDTISEIIEA",
+      "3\tWEAREDISCOVEREDFLEEATONCE",
+      "4\tEXERCISES",
+      "5\tEIEXMSMESAORIWSCE",
+      "6\t133714114238148966225439541018335470986172518171757571896261"
+    ],
+    "sweep": "lengths 0..40 x rails 1..12",
+    "mismatches": 0,
+    "test_input_outputs": [
+      {
+        "input": "2\tXOXOXOXOXOXOXOXOXO",
+        "before": "XXXXXXXXXOOOOOOOOO\tXOOXXOOXXOOXXOOXXO",
+        "after": "XXXXXXXXXOOOOOOOOO\tXOOXXOOXXOOXXOOXXO"
+      },
+      {
+        "input": "3\tTEITELHDVLSNHDTISEIIEA",
+        "before": "TEVHSEETLDLNDIEIAIHSTI\tTHEDEVILISINTHEDETAILS",
+        "after": "TEVHSEETLDLNDIEIAIHSTI\tTHEDEVILISINTHEDETAILS"
+      },
+      {
+        "input": "3\tWEAREDISCOVEREDFLEEATONCE",
+        "before": "WECRLTEERDSOEEFEAOCAIVDEN\tWSACEOTVAEORRENDEFCLDEEEI",
+        "after": "WECRLTEERDSOEEFEAOCAIVDEN\tWSACEOTVAEORRENDEFCLDEEEI"
+      },
+      {
+        "input": "4\tEXERCISES",
+        "before": "ESXIEECSR\tEEISSRXCE",
+        "after": "ESXIEECSR\tEEISSRXCE"
+      },
+      {
+        "input": "5\tEIEXMSMESAORIWSCE",
+        "before": "ESEIEACEMOSXSRWMI\tEXERCISMISAWESOME",
+        "after": "ESEIEACEMOSXSRWMI\tEXERCISMISAWESOME"
+      },
+      {
+        "input": "6\t133714114238148966225439541018335470986172518171757571896261",
+        "before": "135377328248312551341231565776714690481112118651798786494019\t112358132134558914423337761098715972584418167651094617711286",
+        "after": "135377328248312551341231565776714690481112118651798786494019\t112358132134558914423337761098715972584418167651094617711286"
+      }
+    ]
+  },
+  "executed": {
+    "encode with two rails": true,
+    "encode with three rails": true,
+    "encode with ending in the middle": true,
+    "decode_with_three_rails": true,
+    "decode_with_five_rails": true,
+    "decode_with_six_rails": true
+  },
+  "status": "pass",
+  "failures": []
+}
