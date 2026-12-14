@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Catch name="hello-world">
+  <Group name="hello-world">
+    <TestCase name="test_hello" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t003-tuez1q5s/formatting/hello-world/hello_world_test.cpp" line="12">
+      <OverallResult success="true"/>
+    </TestCase>
+    <OverallResults successes="1" failures="0" expectedFailures="0"/>
+    <OverallResultsCases successes="1" failures="0" expectedFailures="0"/>
+  </Group>
+  <OverallResults successes="1" failures="0" expectedFailures="0"/>
+  <OverallResultsCases successes="1" failures="0" expectedFailures="0"/>
+</Catch>

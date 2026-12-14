@@ -1,0 +1,48 @@
+base: git merge-base HEAD origin/main -> 6f428ebef6746c3e9c6dabc8166da8174c475279
+[PASS] base ref resolved: expected=True actual=True
+[PASS] learner stub unchanged vs base: expected=0 actual=0
+[PASS] learner stub still unsolved (source): expected=False actual=False
+[PASS] mutant differs beyond whitespace: expected=True actual=True
+[PASS] formatting variant differs only in whitespace: expected=True actual=True
+[PASS] original: cmake configure exit code: expected=0 actual=0
+[PASS] original: test executable built: expected=True actual=True
+[PASS] original: driver compiles: expected=0 actual=0
+[PASS] original: driver exit code: expected=0 actual=0
+original: executed 1 case(s), exe rc=0, driver: length=13 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33
+[PASS] formatting: edit applies exactly once: expected=1 actual=1
+[PASS] formatting: cmake configure exit code: expected=0 actual=0
+[PASS] formatting: test executable built: expected=True actual=True
+[PASS] formatting: driver compiles: expected=0 actual=0
+[PASS] formatting: driver exit code: expected=0 actual=0
+formatting: executed 1 case(s), exe rc=0, driver: length=13 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33
+[PASS] mutant: edit applies exactly once: expected=1 actual=1
+[PASS] mutant: cmake configure exit code: expected=0 actual=0
+[PASS] mutant: test executable built: expected=True actual=True
+[PASS] mutant: driver compiles: expected=0 actual=0
+[PASS] mutant: driver exit code: expected=0 actual=0
+mutant: executed 1 case(s), exe rc=1, driver: length=14 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33 10
+[PASS] stub: cmake configure exit code: expected=0 actual=0
+[PASS] stub: test executable built: expected=True actual=True
+stub: executed 1 case(s), exe rc=1, driver: None
+[PASS] original: non-zero test run: expected=True actual=True
+[PASS] original: executed case count: expected=1 actual=1
+[PASS] original: test executable exit code: expected=0 actual=0
+[PASS] original: build (which runs the tests) exit code: expected=0 actual=0
+[PASS] original: test_hello passes: expected=True actual=True
+[PASS] original: driver output: expected='length=13 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33' actual='length=13 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33'
+[PASS] formatting: test executable exit code: expected=0 actual=0
+[PASS] formatting: test_hello passes: expected=True actual=True
+[PASS] formatting: driver output identical to original: expected='length=13 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33' actual='length=13 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33'
+[PASS] mutant: test executable exit code is non-zero: expected=True actual=True
+[PASS] mutant: test_hello fails: expected=False actual=False
+[PASS] mutant: failing assertion is the REQUIRE in test_hello: expected=True actual=True
+[PASS] mutant: driver output differs from original: expected=True actual=True
+[PASS] mutant: driver shows one extra byte (10 = newline): expected='length=14 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33 10' actual='length=14 bytes=72 101 108 108 111 44 32 87 111 114 108 100 33 10'
+[PASS] stub: test_hello fails: expected=False actual=False
+[PASS] hints.md exists: expected=True actual=True
+[PASS] hints.md explains the exact-match contract: expected=True actual=True
+[PASS] hints.md gives a diagnostic: expected=True actual=True
+[PASS] hints.md does not publish the reference body: expected=False actual=False
+[PASS] maintenance page records mutant and rejecting test: expected=True actual=True
+
+41 assertions, 0 failed
