@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Catch name="leap">
+  <Group name="leap">
+    <TestCase name="not_divisible_by_4" tags="[6466b30d-519c-438e-935d-388224ab5223]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t002-lh4q1gm3/leap/leap_test.cpp" line="8">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="divisible_by_2_not_divisible_by_4" tags="[ac227e82-ee82-4a09-9eb6-4f84331ffdb0]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t002-lh4q1gm3/leap/leap_test.cpp" line="14">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="divisible_by_4_not_divisible_by_100" tags="[4fe9b84c-8e65-489e-970b-856d60b8b78e]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t002-lh4q1gm3/leap/leap_test.cpp" line="19">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="divisible_by_4_and_5_is_still_a_leap_year" tags="[7fc6aed7-e63c-48f5-ae05-5fe182f60a5d]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t002-lh4q1gm3/leap/leap_test.cpp" line="24">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="divisible_by_100_not_divisible_by_400" tags="[78a7848f-9667-4192-ae53-87b30c9a02dd]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t002-lh4q1gm3/leap/leap_test.cpp" line="29">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="divisible_by_100_but_not_by_3_is_still_not_a_leap_year" tags="[9d70f938-537c-40a6-ba19-f50739ce8bac]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t002-lh4q1gm3/leap/leap_test.cpp" line="34">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="divisible_by_400" tags="[42ee56ad-d3e6-48f1-8e3f-c84078d916fc]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t002-lh4q1gm3/leap/leap_test.cpp" line="38">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="divisible_by_400_but_not_by_125_is_still_a_leap_year" tags="[57902c77-6fe9-40de-8302-587b5c27121e]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t002-lh4q1gm3/leap/leap_test.cpp" line="43">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="divisible_by_200_not_divisible_by_400" tags="[c30331f6-f9f6-4881-ad38-8ca8c12520c1]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t002-lh4q1gm3/leap/leap_test.cpp" line="48">
+      <OverallResult success="true"/>
+    </TestCase>
+    <OverallResults successes="9" failures="0" expectedFailures="0"/>
+    <OverallResultsCases successes="9" failures="0" expectedFailures="0"/>
+  </Group>
+  <OverallResults successes="9" failures="0" expectedFailures="0"/>
+  <OverallResultsCases successes="9" failures="0" expectedFailures="0"/>
+</Catch>
