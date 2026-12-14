@@ -1,0 +1,39 @@
+{
+  "exercise": "exercises/practice/high-scores",
+  "filter": null,
+  "reference_dir": null,
+  "stub": false,
+  "files": {
+    "solution": [
+      "high_scores.cpp",
+      "high_scores.h"
+    ],
+    "test": [
+      "high_scores_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ]
+  },
+  "learner_hashes_before": {
+    "high_scores.cpp": "682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff",
+    "high_scores.h": "d4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962",
+    "high_scores_test.cpp": "481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61"
+  },
+  "workdir": "<tmp>/r20-t009-XXXX",
+  "substituted": [
+    "example.cpp -> high_scores.cpp",
+    "example.h -> high_scores.h"
+  ],
+  "configure_exit": 0,
+  "workdir_removed": true,
+  "learner_hashes_after": {
+    "high_scores.cpp": "682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff",
+    "high_scores.h": "d4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962",
+    "high_scores_test.cpp": "481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61"
+  },
+  "learner_unchanged": true,
+  "interrupted": "SIGINT",
+  "exit_status": 130
+}

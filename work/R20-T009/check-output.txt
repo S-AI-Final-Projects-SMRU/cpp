@@ -1,0 +1,35 @@
+base: git merge-base HEAD origin/main -> 6f428ebef6746c3e9c6dabc8166da8174c475279
+[PASS] base ref resolved: expected=True actual=True
+[PASS] learner stub unchanged vs base: expected=0 actual=0
+[PASS] TEST_CASE count == included tests.toml cases: expected=12 actual=12
+[PASS] real-reference: runner exit status: expected=0 actual=0
+[PASS] real-reference: learner hashes identical before/after: expected={'high_scores.cpp': '682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff', 'high_scores.h': 'd4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962', 'high_scores_test.cpp': '481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61'} actual={'high_scores.cpp': '682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff', 'high_scores.h': 'd4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962', 'high_scores_test.cpp': '481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61'}
+[PASS] real-reference: temporary directory removed: expected=False actual=False
+[PASS] real-reference: executed case count: expected=12 actual=12
+[PASS] real-reference: non-zero test run: expected=True actual=True
+[PASS] real-reference: all cases pass: expected=[] actual=[]
+[PASS] real-reference: named case passes: List of scores: expected=True actual=True
+[PASS] real-reference: named case passes: Latest score: expected=True actual=True
+[PASS] real-reference: named case passes: Personal best: expected=True actual=True
+[PASS] failing reference: mutation applies once: expected=1 actual=1
+[PASS] failing-reference: runner exit status: expected=1 actual=1
+[PASS] failing-reference: learner hashes identical before/after: expected={'high_scores.cpp': '682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff', 'high_scores.h': 'd4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962', 'high_scores_test.cpp': '481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61'} actual={'high_scores.cpp': '682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff', 'high_scores.h': 'd4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962', 'high_scores_test.cpp': '481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61'}
+[PASS] failing-reference: temporary directory removed: expected=False actual=False
+[PASS] failing-reference: executed case count: expected=12 actual=12
+[PASS] failing-reference: 'Latest score' is among the failures: expected=True actual=True
+[PASS] empty-selection: runner exit status: expected=2 actual=2
+[PASS] empty-selection: learner hashes identical before/after: expected={'high_scores.cpp': '682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff', 'high_scores.h': 'd4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962', 'high_scores_test.cpp': '481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61'} actual={'high_scores.cpp': '682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff', 'high_scores.h': 'd4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962', 'high_scores_test.cpp': '481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61'}
+[PASS] empty-selection: temporary directory removed: expected=False actual=False
+[PASS] empty-selection: executed case count: expected=0 actual=0
+[PASS] learner-stub: runner exit status: expected=1 actual=1
+[PASS] learner-stub: learner hashes identical before/after: expected={'high_scores.cpp': '682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff', 'high_scores.h': 'd4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962', 'high_scores_test.cpp': '481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61'} actual={'high_scores.cpp': '682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff', 'high_scores.h': 'd4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962', 'high_scores_test.cpp': '481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61'}
+[PASS] learner-stub: temporary directory removed: expected=False actual=False
+[PASS] learner-stub: executed case count: expected=12 actual=12
+[PASS] learner-stub: some cases fail (unsolved): expected=True actual=True
+[PASS] interrupted: signal sent while the runner was still working: expected=True actual=True
+[PASS] interrupted: runner exit status: expected=130 actual=130
+[PASS] interrupted: learner hashes identical before/after: expected={'high_scores.cpp': '682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff', 'high_scores.h': 'd4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962', 'high_scores_test.cpp': '481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61'} actual={'high_scores.cpp': '682bf29e4584b5c064a082c7caaab2beb6c45f74aa12b68a6679a448edce08ff', 'high_scores.h': 'd4e53cf4bce7340e781ce53912c30f562ea48bf584ed2f21c0fd8923e0bae962', 'high_scores_test.cpp': '481779d82184945db592138dad81db4085f02a3c7f4575cc40522473df1e8f61'}
+[PASS] interrupted: temporary directory removed: expected=False actual=False
+[PASS] maintenance page documents the command and requirements: expected=True actual=True
+
+32 assertions, 0 failed
