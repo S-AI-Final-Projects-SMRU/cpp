@@ -1,0 +1,21 @@
+{
+  "exercise": "missing-test",
+  "errors": [
+    {
+      "code": "FILE_MISSING",
+      "role": "test",
+      "path": "protein_translation_test.cpp",
+      "detail": "declared file does not exist"
+    }
+  ],
+  "files": {
+    "solution": [
+      "protein_translation.cpp",
+      "protein_translation.h"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ]
+  }
+}

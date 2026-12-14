@@ -1,0 +1,388 @@
+{
+  "assertions": [
+    {
+      "name": "base ref resolved",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "learner stub unchanged vs base",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "learner stub still unsolved",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "config.json unchanged (no mismatch found)",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "real config: checker exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "real config: no errors",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "real config: resolved roles",
+      "expected": {
+        "solution": [
+          "protein_translation.cpp",
+          "protein_translation.h"
+        ],
+        "test": [
+          "protein_translation_test.cpp"
+        ],
+        "example": [
+          ".meta/example.cpp",
+          ".meta/example.h"
+        ]
+      },
+      "actual": {
+        "solution": [
+          "protein_translation.cpp",
+          "protein_translation.h"
+        ],
+        "test": [
+          "protein_translation_test.cpp"
+        ],
+        "example": [
+          ".meta/example.cpp",
+          ".meta/example.h"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "real config: declares no editor files",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "fixture missing-reference: checker exits 1",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "fixture missing-reference: fails for the intended reason",
+      "expected": [
+        [
+          "FILE_MISSING",
+          "example",
+          ".meta/example.cpp"
+        ]
+      ],
+      "actual": [
+        [
+          "FILE_MISSING",
+          "example",
+          ".meta/example.cpp"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "name": "fixture missing-test: checker exits 1",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "fixture missing-test: fails for the intended reason",
+      "expected": [
+        [
+          "FILE_MISSING",
+          "test",
+          "protein_translation_test.cpp"
+        ]
+      ],
+      "actual": [
+        [
+          "FILE_MISSING",
+          "test",
+          "protein_translation_test.cpp"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "name": "fixture outside-exercise: checker exits 1",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "fixture outside-exercise: fails for the intended reason",
+      "expected": [
+        [
+          "PATH_PARENT_TRAVERSAL",
+          "example",
+          "../leap/.meta/example.h"
+        ]
+      ],
+      "actual": [
+        [
+          "PATH_PARENT_TRAVERSAL",
+          "example",
+          "../leap/.meta/example.h"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "name": "fixture symlink-escape: checker exits 1",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "fixture symlink-escape: fails for the intended reason",
+      "expected": [
+        [
+          "PATH_OUTSIDE_EXERCISE",
+          "example",
+          ".meta/example.h"
+        ]
+      ],
+      "actual": [
+        [
+          "PATH_OUTSIDE_EXERCISE",
+          "example",
+          ".meta/example.h"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "name": "dotfiles copied",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "cmake configure exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "cmake build exit code (also runs tests)",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "test executable exists",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "test executable exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "non-zero test run",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "executed count == TEST_CASEs in test file",
+      "expected": 27,
+      "actual": 27,
+      "pass": true
+    },
+    {
+      "name": "executed count == included tests.toml cases",
+      "expected": 27,
+      "actual": 27,
+      "pass": true
+    },
+    {
+      "name": "all executed cases pass",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "named case passes: Methionine RNA sequence",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "named case passes: Phenylalanine RNA sequence 1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "named case passes: Phenylalanine RNA sequence 2",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "maintenance page names the real stub, reference and test paths",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "maintenance page distinguishes generated artifacts",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "maintenance page gives the validation command",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "inputs": {
+    "config": "exercises/practice/protein-translation/.meta/config.json",
+    "solution": [
+      "protein_translation.cpp",
+      "protein_translation.h"
+    ],
+    "test": [
+      "protein_translation_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ],
+    "editor": [],
+    "tool": "tools/course_checks/r20-t008.py",
+    "base_ref": "git merge-base HEAD origin/main",
+    "base_commit": "6f428ebef6746c3e9c6dabc8166da8174c475279"
+  },
+  "tools": {
+    "python": "3.15.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "git": "git version 2.56.0"
+  },
+  "fixtures": {
+    "missing-reference": {
+      "expected": [
+        [
+          "FILE_MISSING",
+          "example",
+          ".meta/example.cpp"
+        ]
+      ],
+      "errors": [
+        {
+          "code": "FILE_MISSING",
+          "role": "example",
+          "path": ".meta/example.cpp",
+          "detail": "declared file does not exist"
+        }
+      ]
+    },
+    "missing-test": {
+      "expected": [
+        [
+          "FILE_MISSING",
+          "test",
+          "protein_translation_test.cpp"
+        ]
+      ],
+      "errors": [
+        {
+          "code": "FILE_MISSING",
+          "role": "test",
+          "path": "protein_translation_test.cpp",
+          "detail": "declared file does not exist"
+        }
+      ]
+    },
+    "outside-exercise": {
+      "expected": [
+        [
+          "PATH_PARENT_TRAVERSAL",
+          "example",
+          "../leap/.meta/example.h"
+        ]
+      ],
+      "errors": [
+        {
+          "code": "PATH_PARENT_TRAVERSAL",
+          "role": "example",
+          "path": "../leap/.meta/example.h",
+          "detail": "`..` is not allowed"
+        }
+      ]
+    },
+    "symlink-escape": {
+      "expected": [
+        [
+          "PATH_OUTSIDE_EXERCISE",
+          "example",
+          ".meta/example.h"
+        ]
+      ],
+      "errors": [
+        {
+          "code": "PATH_OUTSIDE_EXERCISE",
+          "role": "example",
+          "path": ".meta/example.h",
+          "detail": "resolves to /private<fixture>/exercises/practice/leap/.meta/example.h, outside /private<fixture>/exercises/practice/protein-translation"
+        }
+      ]
+    }
+  },
+  "executed": {
+    "Methionine RNA sequence": true,
+    "Phenylalanine RNA sequence 1": true,
+    "Phenylalanine RNA sequence 2": true,
+    "Leucine RNA sequence 1": true,
+    "Leucine RNA sequence 2": true,
+    "Serine RNA sequence 1": true,
+    "Serine RNA sequence 2": true,
+    "Serine RNA sequence 3": true,
+    "Serine RNA sequence 4": true,
+    "Tyrosine RNA sequence 1": true,
+    "Tyrosine RNA sequence 2": true,
+    "Cysteine RNA sequence 1": true,
+    "Cysteine RNA sequence 2": true,
+    "Tryptophan RNA sequence": true,
+    "STOP codon RNA sequence 1": true,
+    "STOP codon RNA sequence 2": true,
+    "STOP codon RNA sequence 3": true,
+    "Translate RNA strand into correct protein list": true,
+    "Sequence of two protein codons translates into proteins": true,
+    "Sequence of two different protein codons translates into proteins": true,
+    "Empty RNA sequence results in no proteins": true,
+    "Translation stops if STOP codon at beginning of sequence": true,
+    "Translation stops if STOP codon at end of two-codon sequence": true,
+    "Translation stops if STOP codon at end of three-codon sequence": true,
+    "Translation stops if STOP codon in middle of three-codon sequence": true,
+    "Translation stops if STOP codon in middle of six-codon sequence": true,
+    "Sequence of two non-STOP codons does not translate to a STOP codon": true
+  },
+  "status": "pass",
+  "failures": []
+}

@@ -1,0 +1,23 @@
+{
+  "exercise": "missing-reference",
+  "errors": [
+    {
+      "code": "FILE_MISSING",
+      "role": "example",
+      "path": ".meta/example.cpp",
+      "detail": "declared file does not exist"
+    }
+  ],
+  "files": {
+    "solution": [
+      "protein_translation.cpp",
+      "protein_translation.h"
+    ],
+    "test": [
+      "protein_translation_test.cpp"
+    ],
+    "example": [
+      ".meta/example.h"
+    ]
+  }
+}

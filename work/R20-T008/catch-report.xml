@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Catch name="protein-translation">
+  <Group name="protein-translation">
+    <TestCase name="Methionine RNA sequence" tags="[96d3d44f-34a2-4db4-84cd-fff523e069be]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="15">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Phenylalanine RNA sequence 1" tags="[1b4c56d8-d69f-44eb-be0e-7b17546143d9]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="23">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Phenylalanine RNA sequence 2" tags="[81b53646-bd57-4732-b2cb-6b1880e36d11]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="29">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Leucine RNA sequence 1" tags="[42f69d4f-19d2-4d2c-a8b0-f0ae9ee1b6b4]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="34">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Leucine RNA sequence 2" tags="[ac5edadd-08ed-40a3-b2b9-d82bb50424c4]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="38">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Serine RNA sequence 1" tags="[8bc36e22-f984-44c3-9f6b-ee5d4e73f120]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="42">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Serine RNA sequence 2" tags="[5c3fa5da-4268-44e5-9f4b-f016ccf90131]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="46">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Serine RNA sequence 3" tags="[00579891-b594-42b4-96dc-7ff8bf519606]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="50">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Serine RNA sequence 4" tags="[08c61c3b-fa34-4950-8c4a-133945570ef6]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="54">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Tyrosine RNA sequence 1" tags="[54e1e7d8-63c0-456d-91d2-062c72f8eef5]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="58">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Tyrosine RNA sequence 2" tags="[47bcfba2-9d72-46ad-bbce-22f7666b7eb1]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="62">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Cysteine RNA sequence 1" tags="[3a691829-fe72-43a7-8c8e-1bd083163f72]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="66">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Cysteine RNA sequence 2" tags="[1b6f8a26-ca2f-43b8-8262-3ee446021767]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="70">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Tryptophan RNA sequence" tags="[1e91c1eb-02c0-48a0-9e35-168ad0cb5f39]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="74">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="STOP codon RNA sequence 1" tags="[e547af0b-aeab-49c7-9f13-801773a73557]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="80">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="STOP codon RNA sequence 2" tags="[67640947-ff02-4f23-a2ef-816f8a2ba72e]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="85">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="STOP codon RNA sequence 3" tags="[9c2ad527-ebc9-4ace-808b-2b6447cb54cb]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="90">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Translate RNA strand into correct protein list" tags="[d0f295df-fb70-425c-946c-ec2ec185388e]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="95">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Sequence of two protein codons translates into proteins" tags="[f4d9d8ee-00a8-47bf-a1e3-1641d4428e54]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="101">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Sequence of two different protein codons translates into proteins" tags="[dd22eef3-b4f1-4ad6-bb0b-27093c090a9d]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="107">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Empty RNA sequence results in no proteins" tags="[2c44f7bf-ba20-43f7-a3bf-f2219c0c3f98]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="113">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Translation stops if STOP codon at beginning of sequence" tags="[e30e8505-97ec-4e5f-a73e-5726a1faa1f4]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="118">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Translation stops if STOP codon at end of two-codon sequence" tags="[5358a20b-6f4c-4893-bce4-f929001710f3]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="123">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Translation stops if STOP codon at end of three-codon sequence" tags="[ba16703a-1a55-482f-bb07-b21eef5093a3]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="129">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Translation stops if STOP codon in middle of three-codon sequence" tags="[4089bb5a-d5b4-4e71-b79e-b8d1f14a2911]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="135">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Translation stops if STOP codon in middle of six-codon sequence" tags="[2c2a2a60-401f-4a80-b977-e0715b23b93d]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="141">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="Sequence of two non-STOP codons does not translate to a STOP codon" tags="[f6f92714-769f-4187-9524-e353e8a41a80]" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t008-7x6nl9kc/build-copy/protein-translation/protein_translation_test.cpp" line="147">
+      <OverallResult success="true"/>
+    </TestCase>
+    <OverallResults successes="27" failures="0" expectedFailures="0"/>
+    <OverallResultsCases successes="27" failures="0" expectedFailures="0"/>
+  </Group>
+  <OverallResults successes="27" failures="0" expectedFailures="0"/>
+  <OverallResultsCases successes="27" failures="0" expectedFailures="0"/>
+</Catch>

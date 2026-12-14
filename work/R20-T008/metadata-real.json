@@ -1,0 +1,17 @@
+{
+  "exercise": "real",
+  "errors": [],
+  "files": {
+    "solution": [
+      "protein_translation.cpp",
+      "protein_translation.h"
+    ],
+    "test": [
+      "protein_translation_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ]
+  }
+}

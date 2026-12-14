@@ -1,0 +1,24 @@
+{
+  "exercise": "outside-exercise",
+  "errors": [
+    {
+      "code": "PATH_PARENT_TRAVERSAL",
+      "role": "example",
+      "path": "../leap/.meta/example.h",
+      "detail": "`..` is not allowed"
+    }
+  ],
+  "files": {
+    "solution": [
+      "protein_translation.cpp",
+      "protein_translation.h"
+    ],
+    "test": [
+      "protein_translation_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ]
+  }
+}
