@@ -1,0 +1,43 @@
+base: git merge-base HEAD origin/main -> 6f428ebef6746c3e9c6dabc8166da8174c475279
+[PASS] base ref resolved: expected=True actual=True
+[PASS] learner stub unchanged vs base: expected=0 actual=0
+[PASS] learner stub still unsolved: expected=False actual=False
+[PASS] construct present in is_prime: expected=True actual=True
+[PASS] probes run down to 2 (inclusive root): expected=True actual=True
+[PASS] is_prime takes int by value (no const reference): expected=True actual=True
+[PASS] hints.md exists: expected=True actual=True
+[PASS] hint names the construct: expected=True actual=True
+[PASS] hint links the language reference: expected=True actual=True
+[PASS] hint has two micro-examples with published output: expected=[True, True] actual=[True, True]
+[PASS] example 1: does not solve the exercise: expected=False actual=False
+[PASS] example 1: compiles (-Wall -Wextra -Werror): expected=0 actual=0
+[PASS] example 1: exit code: expected=0 actual=0
+[PASS] example 1: output == published hint output: expected=['48: root=6 probes=6,5,4,3,2', '49: root=7 probes=7,6,5,4,3,2', '50: root=7 probes=7,6,5,4,3,2'] actual=['48: root=6 probes=6,5,4,3,2', '49: root=7 probes=7,6,5,4,3,2', '50: root=7 probes=7,6,5,4,3,2']
+[PASS] example 1: output == independent computation: expected=['48: root=6 probes=6,5,4,3,2', '49: root=7 probes=7,6,5,4,3,2', '50: root=7 probes=7,6,5,4,3,2'] actual=['48: root=6 probes=6,5,4,3,2', '49: root=7 probes=7,6,5,4,3,2', '50: root=7 probes=7,6,5,4,3,2']
+[PASS] example 2: does not solve the exercise: expected=False actual=False
+[PASS] example 2: compiles (-Wall -Wextra -Werror): expected=0 actual=0
+[PASS] example 2: exit code: expected=0 actual=0
+[PASS] example 2: output == published hint output: expected=['4: p <= root finds a divisor: true, p < root finds a divisor: false', '6: p <= root finds a divisor: true, p < root finds a divisor: false', '9: p <= root finds a divisor: true, p < root finds a divisor: false', '49: p <= root finds a divisor: true, p < root finds a divisor: false'] actual=['4: p <= root finds a divisor: true, p < root finds a divisor: false', '6: p <= root finds a divisor: true, p < root finds a divisor: false', '9: p <= root finds a divisor: true, p < root finds a divisor: false', '49: p <= root finds a divisor: true, p < root finds a divisor: false']
+[PASS] example 2: output == independent computation: expected=['4: p <= root finds a divisor: true, p < root finds a divisor: false', '6: p <= root finds a divisor: true, p < root finds a divisor: false', '9: p <= root finds a divisor: true, p < root finds a divisor: false', '49: p <= root finds a divisor: true, p < root finds a divisor: false'] actual=['4: p <= root finds a divisor: true, p < root finds a divisor: false', '6: p <= root finds a divisor: true, p < root finds a divisor: false', '9: p <= root finds a divisor: true, p < root finds a divisor: false', '49: p <= root finds a divisor: true, p < root finds a divisor: false']
+[PASS] dotfiles copied: expected=True actual=True
+[PASS] reference: cmake configure exit code: expected=0 actual=0
+[PASS] reference: test executable exists: expected=True actual=True
+[PASS] reference: cmake build exit code (also runs tests): expected=0 actual=0
+[PASS] reference: test executable exit code: expected=0 actual=0
+executed cases: 5
+[PASS] non-zero test run: expected=True actual=True
+[PASS] executed count == expected: expected=5 actual=5
+[PASS] all executed cases pass: expected=[] actual=[]
+[PASS] named case passes: first: expected=True actual=True
+[PASS] named case passes: second: expected=True actual=True
+[PASS] named case passes: sixth: expected=True actual=True
+[PASS] pitfall mutation applies once: expected=1 actual=1
+[PASS] pitfall: cmake configure exit code: expected=0 actual=0
+[PASS] pitfall: test executable exists: expected=True actual=True
+[PASS] pitfall: test executable fails: expected=True actual=True
+[PASS] pitfall: sixth fails: expected=False actual=False
+[PASS] pitfall: nth(6) driver compiles: expected=0 actual=0
+[PASS] pitfall: nth(6) returns 7 (as the hint says): expected='7' actual='7'
+[PASS] hint states the pitfall result: expected=True actual=True
+
+39 assertions, 0 failed

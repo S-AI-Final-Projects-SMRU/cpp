@@ -1,0 +1,357 @@
+{
+  "assertions": [
+    {
+      "name": "base ref resolved",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "learner stub unchanged vs base",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "learner stub still unsolved",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "construct present in is_prime",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "probes run down to 2 (inclusive root)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "is_prime takes int by value (no const reference)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "hints.md exists",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "hint names the construct",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "hint links the language reference",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "hint has two micro-examples with published output",
+      "expected": [
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "name": "example 1: does not solve the exercise",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "example 1: compiles (-Wall -Wextra -Werror)",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "example 1: exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "example 1: output == published hint output",
+      "expected": [
+        "48: root=6 probes=6,5,4,3,2",
+        "49: root=7 probes=7,6,5,4,3,2",
+        "50: root=7 probes=7,6,5,4,3,2"
+      ],
+      "actual": [
+        "48: root=6 probes=6,5,4,3,2",
+        "49: root=7 probes=7,6,5,4,3,2",
+        "50: root=7 probes=7,6,5,4,3,2"
+      ],
+      "pass": true
+    },
+    {
+      "name": "example 1: output == independent computation",
+      "expected": [
+        "48: root=6 probes=6,5,4,3,2",
+        "49: root=7 probes=7,6,5,4,3,2",
+        "50: root=7 probes=7,6,5,4,3,2"
+      ],
+      "actual": [
+        "48: root=6 probes=6,5,4,3,2",
+        "49: root=7 probes=7,6,5,4,3,2",
+        "50: root=7 probes=7,6,5,4,3,2"
+      ],
+      "pass": true
+    },
+    {
+      "name": "example 2: does not solve the exercise",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "example 2: compiles (-Wall -Wextra -Werror)",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "example 2: exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "example 2: output == published hint output",
+      "expected": [
+        "4: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "6: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "9: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "49: p <= root finds a divisor: true, p < root finds a divisor: false"
+      ],
+      "actual": [
+        "4: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "6: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "9: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "49: p <= root finds a divisor: true, p < root finds a divisor: false"
+      ],
+      "pass": true
+    },
+    {
+      "name": "example 2: output == independent computation",
+      "expected": [
+        "4: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "6: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "9: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "49: p <= root finds a divisor: true, p < root finds a divisor: false"
+      ],
+      "actual": [
+        "4: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "6: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "9: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "49: p <= root finds a divisor: true, p < root finds a divisor: false"
+      ],
+      "pass": true
+    },
+    {
+      "name": "dotfiles copied",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "reference: cmake configure exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "reference: test executable exists",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "reference: cmake build exit code (also runs tests)",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "reference: test executable exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "non-zero test run",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "executed count == expected",
+      "expected": 5,
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "name": "all executed cases pass",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "named case passes: first",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "named case passes: second",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "named case passes: sixth",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "pitfall mutation applies once",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "pitfall: cmake configure exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "pitfall: test executable exists",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "pitfall: test executable fails",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "pitfall: sixth fails",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "pitfall: nth(6) driver compiles",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "pitfall: nth(6) returns 7 (as the hint says)",
+      "expected": "7",
+      "actual": "7",
+      "pass": true
+    },
+    {
+      "name": "hint states the pitfall result",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "inputs": {
+    "config": "exercises/practice/nth-prime/.meta/config.json",
+    "solution": [
+      "nth_prime.cpp",
+      "nth_prime.h"
+    ],
+    "test": [
+      "nth_prime_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ],
+    "construct": "static_cast<int>(std::sqrt(n))",
+    "pitfall_mutation": [
+      "static_cast<int>(std::sqrt(n));",
+      "static_cast<int>(std::sqrt(n)) - 1;"
+    ],
+    "base_ref": "git merge-base HEAD origin/main",
+    "base_commit": "6f428ebef6746c3e9c6dabc8166da8174c475279"
+  },
+  "tools": {
+    "python": "3.15.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "git": "git version 2.56.0"
+  },
+  "micro_examples": [
+    {
+      "source": "#include <cmath>\n#include <iostream>\n\nint main() {\n    for (int n : {48, 49, 50}) {\n        int root = static_cast<int>(std::sqrt(n));\n        std::cout << n << \": root=\" << root << \" probes=\";\n        for (int p = root; p > 1; --p) std::cout << p << (p > 2 ? \",\" : \"\\n\");\n    }\n}\n",
+      "published": [
+        "48: root=6 probes=6,5,4,3,2",
+        "49: root=7 probes=7,6,5,4,3,2",
+        "50: root=7 probes=7,6,5,4,3,2"
+      ],
+      "actual": [
+        "48: root=6 probes=6,5,4,3,2",
+        "49: root=7 probes=7,6,5,4,3,2",
+        "50: root=7 probes=7,6,5,4,3,2"
+      ]
+    },
+    {
+      "source": "#include <cmath>\n#include <iostream>\n\nint main() {\n    std::cout << std::boolalpha;\n    for (int n : {4, 6, 9, 49}) {\n        int root = static_cast<int>(std::sqrt(n));\n        bool inclusive = false, exclusive = false;\n        for (int p = 2; p <= root; ++p) inclusive = inclusive || n % p == 0;\n        for (int p = 2; p < root; ++p) exclusive = exclusive || n % p == 0;\n        std::cout << n << \": p <= root finds a divisor: \" << inclusive\n                  << \", p < root finds a divisor: \" << exclusive << '\\n';\n    }\n}\n",
+      "published": [
+        "4: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "6: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "9: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "49: p <= root finds a divisor: true, p < root finds a divisor: false"
+      ],
+      "actual": [
+        "4: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "6: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "9: p <= root finds a divisor: true, p < root finds a divisor: false",
+        "49: p <= root finds a divisor: true, p < root finds a divisor: false"
+      ]
+    }
+  ],
+  "executed": {
+    "first": true,
+    "second": true,
+    "sixth": true,
+    "big_prime": true,
+    "weird_case": true
+  },
+  "pitfall": {
+    "cases": {
+      "first": true,
+      "second": true,
+      "sixth": false,
+      "big_prime": false,
+      "weird_case": true
+    },
+    "test_executable_exit": 2
+  },
+  "status": "pass",
+  "failures": []
+}

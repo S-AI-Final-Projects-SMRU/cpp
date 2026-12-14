@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Catch name="nth-prime">
+  <Group name="nth-prime">
+    <TestCase name="first" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t007-qdtr0p94/pitfall/nth-prime/nth_prime_test.cpp" line="9">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t007-qdtr0p94/pitfall/nth-prime/nth_prime_test.cpp" line="12">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="sixth" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t007-qdtr0p94/pitfall/nth-prime/nth_prime_test.cpp" line="14">
+      <Expression success="false" type="REQUIRE" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t007-qdtr0p94/pitfall/nth-prime/nth_prime_test.cpp" line="14">
+        <Original>
+          13 == nth_prime::nth(6)
+        </Original>
+        <Expanded>
+          13 == 7
+        </Expanded>
+      </Expression>
+      <OverallResult success="false"/>
+    </TestCase>
+    <TestCase name="big_prime" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t007-qdtr0p94/pitfall/nth-prime/nth_prime_test.cpp" line="16">
+      <Expression success="false" type="REQUIRE" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t007-qdtr0p94/pitfall/nth-prime/nth_prime_test.cpp" line="16">
+        <Original>
+          104743 == nth_prime::nth(10001)
+        </Original>
+        <Expanded>
+          104743 (0x19927) == 103787 (0x1956b)
+        </Expanded>
+      </Expression>
+      <OverallResult success="false"/>
+    </TestCase>
+    <TestCase name="weird_case" filename="/private/var/folders/fn/nswp0ycn6rddhg16vfpqf4rm0000gn/T/r20-t007-qdtr0p94/pitfall/nth-prime/nth_prime_test.cpp" line="18">
+      <OverallResult success="true"/>
+    </TestCase>
+    <OverallResults successes="3" failures="2" expectedFailures="0"/>
+    <OverallResultsCases successes="3" failures="2" expectedFailures="0"/>
+  </Group>
+  <OverallResults successes="3" failures="2" expectedFailures="0"/>
+  <OverallResultsCases successes="3" failures="2" expectedFailures="0"/>
+</Catch>
