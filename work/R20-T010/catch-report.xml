@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Catch name="meetup">
+  <Group name="meetup">
+    <TestCase name="monteenth_of_May_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="16">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="monteenth_of_August_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="24">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="monteenth_of_September_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="31">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="tuesteenth_of_March_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="38">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="tuesteenth_of_April_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="45">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="tuesteenth_of_August_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="52">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="wednesteenth_of_January_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="59">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="wednesteenth_of_February_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="66">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="wednesteenth_of_June_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="73">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="thursteenth_of_May_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="80">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="thursteenth_of_June_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="87">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="thursteenth_of_September_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="94">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="friteenth_of_April_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="101">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="friteenth_of_Aug_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="108">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="friteenth_of_September_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="115">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="saturteenth_of_February_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="122">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="saturteenth_of_October_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="129">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="sunteenth_of_May_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="136">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="sunteenth_of_June_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="143">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="sunteenth_of_October_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="150">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="first_Monday_of_March_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="157">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="first_Monday_of_April_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="164">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="first_Tuesday_of_May_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="171">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="first_Tuesday_of_June_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="178">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="first_Wednesday_of_July_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="185">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="first_Wednesday_of_August_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="192">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="first_Thursday_of_September_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="199">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="first_Thursday_of_October_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="206">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="first_Friday_of_November_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="213">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="first_Friday_of_December_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="220">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="first_Saturday_of_January_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="227">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="first_Saturday_of_February_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="234">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="first_Sunday_of_March_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="241">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="first_Sunday_of_April_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="248">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second_Monday_of_March_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="255">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second_Monday_of_April_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="262">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second_Tuesday_of_May_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="269">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second_Tuesday_of_June_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="276">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second_Wednesday_of_July_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="283">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second_Wednesday_of_August_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="290">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second_Thursday_of_September_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="297">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second_Thursday_of_October_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="304">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second_Friday_of_November_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="311">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second_Friday_of_December_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="318">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second_Saturday_of_January_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="325">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second_Saturday_of_February_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="332">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second_Sunday_of_March_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="339">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="second_Sunday_of_April_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="346">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="third_Monday_of_March_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="353">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="third_Monday_of_April_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="360">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="third_Tuesday_of_May_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="367">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="third_Tuesday_of_June_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="374">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="third_Wednesday_of_July_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="381">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="third_Wednesday_of_August_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="388">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="third_Thursday_of_September_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="395">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="third_Thursday_of_October_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="402">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="third_Friday_of_November_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="409">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="third_Friday_of_December_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="416">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="third_Saturday_of_January_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="423">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="third_Saturday_of_February_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="430">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="third_Sunday_of_March_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="437">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="third_Sunday_of_April_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="444">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="fourth_Monday_of_March_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="451">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="fourth_Monday_of_April_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="458">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="fourth_Tuesday_of_May_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="465">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="fourth_Tuesday_of_June_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="472">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="fourth_Wednesday_of_July_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="479">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="fourth_Wednesday_of_August_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="486">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="fourth_Thursday_of_September_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="493">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="fourth_Thursday_of_October_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="500">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="fourth_Friday_of_November_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="507">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="fourth_Friday_of_December_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="514">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="fourth_Saturday_of_January_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="521">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="fourth_Saturday_of_February_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="528">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="fourth_Sunday_of_March_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="535">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="fourth_Sunday_of_April_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="542">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="last_Monday_of_March_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="549">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="last_Monday_of_April_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="556">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="last_Tuesday_of_May_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="563">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="last_Tuesday_of_June_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="570">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="last_Wednesday_of_July_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="577">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="last_Wednesday_of_August_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="584">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="last_Thursday_of_September_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="591">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="last_Thursday_of_October_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="598">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="last_Friday_of_November_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="605">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="last_Friday_of_December_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="612">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="last_Saturday_of_January_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="619">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="last_Saturday_of_February_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="626">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="last_Sunday_of_March_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="633">
+      <OverallResult success="true"/>
+    </TestCase>
+    <TestCase name="last_Sunday_of_April_2013" filename="/private<tmp>/reference/meetup/meetup_test.cpp" line="640">
+      <OverallResult success="true"/>
+    </TestCase>
+    <OverallResults successes="90" failures="0" expectedFailures="0"/>
+    <OverallResultsCases successes="90" failures="0" expectedFailures="0"/>
+  </Group>
+  <OverallResults successes="90" failures="0" expectedFailures="0"/>
+  <OverallResultsCases successes="90" failures="0" expectedFailures="0"/>
+</Catch>

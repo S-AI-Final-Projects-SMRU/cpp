@@ -1,0 +1,68 @@
+base: git merge-base HEAD origin/main -> 6f428ebef6746c3e9c6dabc8166da8174c475279
+[PASS] base ref resolved: expected=True actual=True
+[PASS] learner stub unchanged vs base: expected=0 actual=0
+[PASS] learner stub still unsolved: expected=False actual=False
+[PASS] unchanged: .docs/instructions.md: expected=0 actual=0
+[PASS] unchanged: .docs/introduction.md: expected=0 actual=0
+[PASS] unchanged: .meta/tests.toml: expected=0 actual=0
+[PASS] unchanged: meetup_test.cpp: expected=0 actual=0
+[PASS] test inputs found: monteenth_of_May_2013: expected=True actual=True
+[PASS] test inputs found: monteenth_of_August_2013: expected=True actual=True
+[PASS] test inputs found: monteenth_of_September_2013: expected=True actual=True
+[PASS] monteenth_of_May_2013: test expectation == specification: expected='2013-05-13' actual='2013-05-13'
+[PASS] monteenth_of_May_2013: calls monteenth(): expected='monteenth' actual='monteenth'
+[PASS] monteenth_of_August_2013: test expectation == specification: expected='2013-08-19' actual='2013-08-19'
+[PASS] monteenth_of_August_2013: calls monteenth(): expected='monteenth' actual='monteenth'
+[PASS] monteenth_of_September_2013: test expectation == specification: expected='2013-09-16' actual='2013-09-16'
+[PASS] monteenth_of_September_2013: calls monteenth(): expected='monteenth' actual='monteenth'
+[PASS] hints table has exactly the three selected cases: expected=['monteenth_of_August_2013', 'monteenth_of_May_2013', 'monteenth_of_September_2013'] actual=['monteenth_of_August_2013', 'monteenth_of_May_2013', 'monteenth_of_September_2013']
+[PASS] monteenth_of_May_2013: hints weekday of the 13th: expected='Monday' actual='Monday'
+[PASS] monteenth_of_May_2013: hints Mondays: expected=[6, 13, 20, 27] actual=[6, 13, 20, 27]
+[PASS] monteenth_of_May_2013: hints day in 13..19: expected='13' actual='13'
+[PASS] monteenth_of_May_2013: hints expected date literal: expected='`date{2013, May, 13}`' actual='`date{2013, May, 13}`'
+[PASS] monteenth_of_August_2013: hints weekday of the 13th: expected='Tuesday' actual='Tuesday'
+[PASS] monteenth_of_August_2013: hints Mondays: expected=[5, 12, 19, 26] actual=[5, 12, 19, 26]
+[PASS] monteenth_of_August_2013: hints day in 13..19: expected='19' actual='19'
+[PASS] monteenth_of_August_2013: hints expected date literal: expected='`date{2013, Aug, 19}`' actual='`date{2013, Aug, 19}`'
+[PASS] monteenth_of_September_2013: hints weekday of the 13th: expected='Friday' actual='Friday'
+[PASS] monteenth_of_September_2013: hints Mondays: expected=[2, 9, 16, 23, 30] actual=[2, 9, 16, 23, 30]
+[PASS] monteenth_of_September_2013: hints day in 13..19: expected='16' actual='16'
+[PASS] monteenth_of_September_2013: hints expected date literal: expected='`date{2013, Sep, 16}`' actual='`date{2013, Sep, 16}`'
+[PASS] pitfall: starting after the 13th gives the 20th for May 2013: expected='2013-05-20' actual='2013-05-20'
+[PASS] hints state the May pitfall result (20th): expected=True actual=True
+[PASS] pitfall: starting at the 12th gives the 12th for August 2013: expected='2013-08-12' actual='2013-08-12'
+[PASS] hints state the August pitfall result (12th): expected=True actual=True
+[PASS] hints C++ snippet matches the August 2013 test: expected='2013-08-19' actual='2013-08-19'
+[PASS] hints have an 'unspecified' section: expected=True actual=True
+[PASS] hints say no test requires an exception: expected=True actual=True
+[PASS] hints impose no exception/error rule: expected=[] actual=[]
+[PASS] test file has no exception assertions (REQUIRE_THROWS): expected=0 actual=0
+[PASS] every test case has a tests.toml entry: expected=[] actual=[]
+[PASS] dotfiles copied: expected=True actual=True
+[PASS] reference: cmake configure exit code: expected=0 actual=0
+[PASS] reference: build exit code: expected=0 actual=0
+executed cases: 90
+[PASS] reference: test executable exit code: expected=0 actual=0
+[PASS] non-zero test run: expected=True actual=True
+[PASS] executed count == TEST_CASEs in test file: expected=90 actual=90
+[PASS] all executed cases pass: expected=[] actual=[]
+[PASS] named case passes: monteenth_of_May_2013: expected=True actual=True
+[PASS] named case passes: monteenth_of_August_2013: expected=True actual=True
+[PASS] named case passes: monteenth_of_September_2013: expected=True actual=True
+[PASS] probe builds: expected=[0, 0] actual=[0, 0]
+[PASS] probe exit code: expected=0 actual=0
+[PASS] reference reproduces monteenth_of_May_2013: expected='2013-05-13' actual='2013-05-13'
+[PASS] reference reproduces monteenth_of_August_2013: expected='2013-08-19' actual='2013-08-19'
+[PASS] reference reproduces monteenth_of_September_2013: expected='2013-09-16' actual='2013-09-16'
+[PASS] mutant search-after-13th: applies once: expected=1 actual=1
+[PASS] mutant search-after-13th: cmake configure exit code: expected=0 actual=0
+[PASS] mutant search-after-13th: build exit code: expected=0 actual=0
+[PASS] mutant search-after-13th: test executable exits non-zero: expected=True actual=True
+[PASS] mutant search-after-13th: a named case fails: expected=True actual=True
+[PASS] mutant search-after-11th: applies once: expected=1 actual=1
+[PASS] mutant search-after-11th: cmake configure exit code: expected=0 actual=0
+[PASS] mutant search-after-11th: build exit code: expected=0 actual=0
+[PASS] mutant search-after-11th: test executable exits non-zero: expected=True actual=True
+[PASS] mutant search-after-11th: a named case fails: expected=True actual=True
+
+64 assertions, 0 failed

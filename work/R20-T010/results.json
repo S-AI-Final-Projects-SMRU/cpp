@@ -1,0 +1,582 @@
+{
+  "assertions": [
+    {
+      "name": "base ref resolved",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "learner stub unchanged vs base",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "learner stub still unsolved",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "unchanged: .docs/instructions.md",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "unchanged: .docs/introduction.md",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "unchanged: .meta/tests.toml",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "unchanged: meetup_test.cpp",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "test inputs found: monteenth_of_May_2013",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "test inputs found: monteenth_of_August_2013",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "test inputs found: monteenth_of_September_2013",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_May_2013: test expectation == specification",
+      "expected": "2013-05-13",
+      "actual": "2013-05-13",
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_May_2013: calls monteenth()",
+      "expected": "monteenth",
+      "actual": "monteenth",
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_August_2013: test expectation == specification",
+      "expected": "2013-08-19",
+      "actual": "2013-08-19",
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_August_2013: calls monteenth()",
+      "expected": "monteenth",
+      "actual": "monteenth",
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_September_2013: test expectation == specification",
+      "expected": "2013-09-16",
+      "actual": "2013-09-16",
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_September_2013: calls monteenth()",
+      "expected": "monteenth",
+      "actual": "monteenth",
+      "pass": true
+    },
+    {
+      "name": "hints table has exactly the three selected cases",
+      "expected": [
+        "monteenth_of_August_2013",
+        "monteenth_of_May_2013",
+        "monteenth_of_September_2013"
+      ],
+      "actual": [
+        "monteenth_of_August_2013",
+        "monteenth_of_May_2013",
+        "monteenth_of_September_2013"
+      ],
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_May_2013: hints weekday of the 13th",
+      "expected": "Monday",
+      "actual": "Monday",
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_May_2013: hints Mondays",
+      "expected": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "actual": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_May_2013: hints day in 13..19",
+      "expected": "13",
+      "actual": "13",
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_May_2013: hints expected date literal",
+      "expected": "`date{2013, May, 13}`",
+      "actual": "`date{2013, May, 13}`",
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_August_2013: hints weekday of the 13th",
+      "expected": "Tuesday",
+      "actual": "Tuesday",
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_August_2013: hints Mondays",
+      "expected": [
+        5,
+        12,
+        19,
+        26
+      ],
+      "actual": [
+        5,
+        12,
+        19,
+        26
+      ],
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_August_2013: hints day in 13..19",
+      "expected": "19",
+      "actual": "19",
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_August_2013: hints expected date literal",
+      "expected": "`date{2013, Aug, 19}`",
+      "actual": "`date{2013, Aug, 19}`",
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_September_2013: hints weekday of the 13th",
+      "expected": "Friday",
+      "actual": "Friday",
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_September_2013: hints Mondays",
+      "expected": [
+        2,
+        9,
+        16,
+        23,
+        30
+      ],
+      "actual": [
+        2,
+        9,
+        16,
+        23,
+        30
+      ],
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_September_2013: hints day in 13..19",
+      "expected": "16",
+      "actual": "16",
+      "pass": true
+    },
+    {
+      "name": "monteenth_of_September_2013: hints expected date literal",
+      "expected": "`date{2013, Sep, 16}`",
+      "actual": "`date{2013, Sep, 16}`",
+      "pass": true
+    },
+    {
+      "name": "pitfall: starting after the 13th gives the 20th for May 2013",
+      "expected": "2013-05-20",
+      "actual": "2013-05-20",
+      "pass": true
+    },
+    {
+      "name": "hints state the May pitfall result (20th)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "pitfall: starting at the 12th gives the 12th for August 2013",
+      "expected": "2013-08-12",
+      "actual": "2013-08-12",
+      "pass": true
+    },
+    {
+      "name": "hints state the August pitfall result (12th)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "hints C++ snippet matches the August 2013 test",
+      "expected": "2013-08-19",
+      "actual": "2013-08-19",
+      "pass": true
+    },
+    {
+      "name": "hints have an 'unspecified' section",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "hints say no test requires an exception",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "hints impose no exception/error rule",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "test file has no exception assertions (REQUIRE_THROWS)",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "every test case has a tests.toml entry",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "dotfiles copied",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "reference: cmake configure exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "reference: build exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "reference: test executable exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "non-zero test run",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "executed count == TEST_CASEs in test file",
+      "expected": 90,
+      "actual": 90,
+      "pass": true
+    },
+    {
+      "name": "all executed cases pass",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "named case passes: monteenth_of_May_2013",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "named case passes: monteenth_of_August_2013",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "named case passes: monteenth_of_September_2013",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "probe builds",
+      "expected": [
+        0,
+        0
+      ],
+      "actual": [
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "probe exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "reference reproduces monteenth_of_May_2013",
+      "expected": "2013-05-13",
+      "actual": "2013-05-13",
+      "pass": true
+    },
+    {
+      "name": "reference reproduces monteenth_of_August_2013",
+      "expected": "2013-08-19",
+      "actual": "2013-08-19",
+      "pass": true
+    },
+    {
+      "name": "reference reproduces monteenth_of_September_2013",
+      "expected": "2013-09-16",
+      "actual": "2013-09-16",
+      "pass": true
+    },
+    {
+      "name": "mutant search-after-13th: applies once",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "mutant search-after-13th: cmake configure exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "mutant search-after-13th: build exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "mutant search-after-13th: test executable exits non-zero",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "mutant search-after-13th: a named case fails",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "mutant search-after-11th: applies once",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "mutant search-after-11th: cmake configure exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "mutant search-after-11th: build exit code",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "mutant search-after-11th: test executable exits non-zero",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "mutant search-after-11th: a named case fails",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "inputs": {
+    "config": "exercises/practice/meetup/.meta/config.json",
+    "files": {
+      "solution": [
+        "meetup.cpp",
+        "meetup.h"
+      ],
+      "test": [
+        "meetup_test.cpp"
+      ],
+      "example": [
+        ".meta/example.h"
+      ]
+    },
+    "named_cases": [
+      "monteenth_of_May_2013",
+      "monteenth_of_August_2013",
+      "monteenth_of_September_2013"
+    ],
+    "hints": "exercises/practice/meetup/.docs/hints.md",
+    "base_ref": "git merge-base HEAD origin/main",
+    "base_commit": "6f428ebef6746c3e9c6dabc8166da8174c475279"
+  },
+  "tools": {
+    "python": "3.15.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "git": "git version 2.56.0",
+    "boost": "boost 1.92.0_1"
+  },
+  "selected_inputs": {
+    "monteenth_of_May_2013": {
+      "month": 5,
+      "year": 2013,
+      "function": "monteenth",
+      "expected": "2013-05-13"
+    },
+    "monteenth_of_August_2013": {
+      "month": 8,
+      "year": 2013,
+      "function": "monteenth",
+      "expected": "2013-08-19"
+    },
+    "monteenth_of_September_2013": {
+      "month": 9,
+      "year": 2013,
+      "function": "monteenth",
+      "expected": "2013-09-16"
+    }
+  },
+  "specification": {
+    "monteenth_of_May_2013": {
+      "weekday_of_13th": "Monday",
+      "mondays": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "teenth_monday": "2013-05-13",
+      "search_after_13th": "2013-05-20",
+      "search_from_12th": "2013-05-13"
+    },
+    "monteenth_of_August_2013": {
+      "weekday_of_13th": "Tuesday",
+      "mondays": [
+        5,
+        12,
+        19,
+        26
+      ],
+      "teenth_monday": "2013-08-19",
+      "search_after_13th": "2013-08-19",
+      "search_from_12th": "2013-08-12"
+    },
+    "monteenth_of_September_2013": {
+      "weekday_of_13th": "Friday",
+      "mondays": [
+        2,
+        9,
+        16,
+        23,
+        30
+      ],
+      "teenth_monday": "2013-09-16",
+      "search_after_13th": "2013-09-16",
+      "search_from_12th": "2013-09-16"
+    }
+  },
+  "hints_table": {
+    "monteenth_of_May_2013": [
+      "Monday",
+      "6, 13, 20, 27",
+      "13",
+      "`date{2013, May, 13}`"
+    ],
+    "monteenth_of_August_2013": [
+      "Tuesday",
+      "5, 12, 19, 26",
+      "19",
+      "`date{2013, Aug, 19}`"
+    ],
+    "monteenth_of_September_2013": [
+      "Friday",
+      "2, 9, 16, 23, 30",
+      "16",
+      "`date{2013, Sep, 16}`"
+    ]
+  },
+  "observation_tests_toml_without_test": [
+    "first_friday_of_december_2012",
+    "last_sunday_of_february_2015",
+    "last_wednesday_of_december_2014",
+    "last_wednesday_of_february_2012",
+    "saturteenth_of_april_2013"
+  ],
+  "executed": 90,
+  "tests_toml": {
+    "entries": 95,
+    "included": 95,
+    "with_test_case": 90
+  },
+  "reproduced_with_reference": {
+    "monteenth_of_May_2013": "2013-05-13",
+    "monteenth_of_August_2013": "2013-08-19",
+    "monteenth_of_September_2013": "2013-09-16"
+  },
+  "mutants": {
+    "search-after-13th": {
+      "replacement": "{year_, month_, 13}",
+      "exit": 6,
+      "failed_named": [
+        "monteenth_of_May_2013"
+      ],
+      "failed_total": 6
+    },
+    "search-after-11th": {
+      "replacement": "{year_, month_, 11}",
+      "exit": 7,
+      "failed_named": [
+        "monteenth_of_August_2013"
+      ],
+      "failed_total": 7
+    }
+  },
+  "status": "pass",
+  "failures": []
+}
